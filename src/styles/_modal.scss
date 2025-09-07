@@ -1,0 +1,113 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.modal-overlay {
+  z-index: 999;
+}
+.modal {
+  padding: 40px 40px 30px !important;
+  max-width: 440px;
+  width: 98%;
+  text-align: center;
+  &.lg {
+    .table-wrapper {
+      @media only screen and (max-width: 1199px) {
+        padding: 0 30px;
+        margin: 0 -30px;
+      }
+    }
+  }
+  &.homeModal {
+    max-width: 500px;
+  }
+  @media only screen and (max-width: 767px) {
+    width: calc(100% - 32px);
+    padding: 30px !important;
+  }
+  .modal-content {
+    margin-bottom: 32px;
+    font-size: 14px;
+    color: variables.$black-4c;
+    @media only screen and (max-width: 767px) {
+      margin-bottom: 24px;
+    }
+    h5 {
+      font-weight: 700;
+      color: variables.$black-18;
+      margin-bottom: 16px;
+      font-size: 20px;
+      @media only screen and (max-width: 767px) {
+        font-size: 16px;
+        margin-bottom: 24px;
+      }
+    }
+  }
+  .modalButton {
+    @media only screen and (max-width: 767px) {
+      gap: 12px;
+      flex-direction: row;
+    }
+    .btn {
+      min-width: auto;
+      width: 50%;
+      margin: 0 auto;
+      &.modal-close {
+        margin: 0 auto;
+      }
+    }
+  }
+  .btn {
+    width: 100%;
+    min-width: auto;
+  }
+}
+.modal-content {
+  .modal-close-icon {
+    margin-bottom: 24px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+  }
+  h4 {
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 130%;
+    color: variables.$black-18;
+    margin-bottom: 24px;
+    @media only screen and (max-width: 767px) {
+      font-size: 16px;
+      font-weight: 700;
+    }
+  }
+  .table {
+    border: 1px solid variables.$white-cf;
+    th {
+      padding: 10px 40px;
+      background: variables.$white-fa;
+      border-right: 1px solid variables.$white-cf;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 160%;
+      color: variables.$black-66;
+      &:last-child {
+        border-right: 0;
+      }
+    }
+    td {
+      padding: 14px 10px;
+      border-right: 1px solid variables.$white-cf;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 160%;
+      color: variables.$black-33;
+      width: 33.33%;
+      &:last-child {
+        border-right: 0;
+      }
+    }
+  }
+}
+.modal {
+  &.lg {
+    max-width: 1018px;
+  }
+}

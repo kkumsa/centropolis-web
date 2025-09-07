@@ -1,0 +1,183 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.footer-sec {
+  background-color: variables.$black-41;
+  // border-top: 1px solid variables.$white-d9;
+
+  @media only screen and (max-width: 767px) {
+    border-top: 0;
+  }
+
+  .container {
+    max-width: 400px;
+
+    @media only screen and (max-width: 767px) {
+      max-width: 100%;
+    }
+  }
+
+  .footer-top {
+    padding: 20px 0;
+    border-bottom: 1px solid variables.$black-4c;
+
+    @media only screen and (max-width: 767px) {
+      padding: 32px 0 20px;
+    }
+
+    ul {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+
+      @media only screen and (max-width: 767px) {
+        margin: auto;
+        margin-top: -4px;
+        margin-bottom: -4px;
+      }
+
+      li {
+        padding-right: 24px;
+        position: relative;
+        margin-right: 24px;
+
+        @media only screen and (max-width: 767px) {
+          padding-right: 8px;
+          margin-right: 8px;
+          padding-top: 4px;
+          padding-bottom: 4px;
+        }
+
+        &:after {
+          position: absolute;
+          content: '';
+          background: variables.$black-6e;
+          height: 12px;
+          width: 1px;
+          right: 0;
+          top: 50%;
+          transform: translateY(-50%);
+        }
+
+        a {
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 160%;
+          color: variables.$white-fa;
+
+          @media only screen and (max-width: 767px) {
+            font-size: 12px;
+            font-weight: 500;
+          }
+
+          &:hover {
+            color: variables.$red-cc;
+          }
+        }
+
+        &:last-child {
+          padding-right: 0;
+          margin-right: 0;
+
+          &:after {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+
+  .footer-bttm {
+    padding: 18px 0 46px;
+    text-align: center;
+
+    @media only screen and (max-width: 767px) {
+      padding: 16px 0 32px;
+    }
+
+    .ftr-logo {
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-width: 152px;
+      margin-left: auto;
+      margin-right: auto;
+
+      @media only screen and (max-width: 767px) {
+        margin-bottom: 16px;
+      }
+
+      a {
+        display: inline-block;
+      }
+    }
+
+    .ftr-text {
+      p {
+        color: variables.$white-cf;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 160%;
+        margin-bottom: 14px;
+
+        @media only screen and (max-width: 767px) {
+          font-size: 12px;
+          font-weight: 500;
+          margin-bottom: 13px;
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+
+        span {
+          display: block;
+        }
+
+        a {
+          color: variables.$white-cf;
+
+          @media only screen and (max-width: 767px) {
+            font-weight: 400;
+            margin-top: 2px;
+          }
+
+          &:hover {
+            color: variables.$red-cc;
+          }
+        }
+      }
+
+      .copyrighttxt {
+        p {
+          margin-bottom: 0;
+          font-size: 11px;
+          line-height: 130%;
+
+          @media only screen and (max-width: 767px) {
+            font-size: 12px;
+            line-height: 160%;
+            font-weight: 400;
+          }
+        }
+      }
+    }
+  }
+}
+
+.translated-ltr {
+  .footer-sec {
+    .container {
+      max-width: 600px;
+      @media only screen and (max-width: 767px) {
+        max-width: 100%;
+      }
+    }
+    .footer-top {
+      ul {
+        max-width: inherit;
+      }
+    }
+  }
+}

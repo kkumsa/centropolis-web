@@ -1,0 +1,1009 @@
+@use 'about';
+@use 'amenities';
+@use 'button';
+@use 'community';
+@use 'fonts';
+@use 'footer';
+@use 'header';
+@use 'home';
+@use 'innerbanner';
+@use 'login';
+@use 'modal';
+@use 'my-page';
+@use 'outsideviews';
+@use 'reset';
+@use 'tab';
+@use 'tenantcompanystaff';
+@use 'tenants';
+@use 'tenantservice';
+@use 'terms-of-use';
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+@use 'visitor';
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+*:focus {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+html,
+body {
+  height: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+select:focus-visible {
+  outline: none;
+}
+
+input:focus-visible {
+  outline: none;
+}
+
+textarea:focus-visible {
+  outline: none;
+}
+
+body {
+  font-family: variables.$default-font; // 이미 variables 네임스페이스 사용 중
+  font-size: 16px;
+  line-height: 160%;
+  position: relative;
+  color: variables.$black-33; // 이미 variables 네임스페이스 사용 중
+  font-weight: 400;
+
+  @media screen and (max-width: 991px) {
+    font-size: 14px;
+  }
+}
+
+a {
+  color: variables.$black-66; // 이미 variables 네임스페이스 사용 중
+  text-decoration: none;
+  outline: 0;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+button {
+  transition: all 0.3s ease-in-out;
+}
+
+.btn.focus,
+.btn:focus {
+  outline: 0;
+  box-shadow: none;
+}
+
+input:focus,
+textarea:focus {
+  outline: 0;
+  box-shadow: none;
+  background: variables.$white-fa; // 이미 variables 네임스페이스 사용 중
+}
+
+strong {
+  font-weight: bold;
+}
+
+textarea {
+  resize: none;
+  vertical-align: bottom;
+}
+
+input {
+  outline: none;
+}
+
+input[type='date'] {
+  appearance: none;
+}
+
+input[type='date']::-webkit-calendar-picker-indicator {
+  background: url(@/assets/icons/calendar.svg) no-repeat center center;
+  width: 16px;
+  height: 16px;
+}
+
+h1 {
+  font-size: 54px;
+  line-height: 130%;
+
+  @media only screen and (max-width: 991px) {
+    font-size: 40px;
+  }
+
+  @media only screen and (max-width: 767px) {
+    font-size: 28px;
+  }
+}
+
+h2 {
+  font-size: 40px;
+  line-height: 130%;
+  font-weight: 500;
+
+  @media only screen and (max-width: 991px) {
+    font-size: 30px;
+  }
+
+  @media only screen and (max-width: 767px) {
+    font-size: 24px;
+  }
+
+  &.font-30 {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 130%;
+    color: variables.$black-18; // 이미 variables 네임스페이스 사용 중
+    margin-bottom: 24px;
+
+    @media only screen and (max-width: 991px) {
+      font-size: 24px;
+    }
+
+    @media only screen and (max-width: 767px) {
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+  }
+
+  &.font-36 {
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 130%;
+    color: variables.$black-33; // 이미 variables 네임스페이스 사용 중
+    margin-bottom: 24px;
+
+    @media only screen and (max-width: 991px) {
+      font-size: 28px;
+    }
+
+    @media only screen and (max-width: 767px) {
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    &.m-0 {
+      margin-bottom: 0;
+    }
+  }
+}
+
+h3 {
+  font-size: 30px;
+  line-height: 130%;
+
+  @media only screen and (max-width: 991px) {
+    font-size: 25px;
+  }
+
+  @media only screen and (max-width: 767px) {
+    font-size: 20px;
+  }
+
+  &.font-22 {
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 130%;
+    color: variables.$black-18; // 이미 variables 네임스페이스 사용 중
+
+    @media only screen and (max-width: 991px) {
+      font-size: 18px;
+    }
+
+    @media only screen and (max-width: 767px) {
+      font-size: 16px;
+    }
+  }
+}
+
+h4 {
+  font-size: 24px;
+  line-height: 130%;
+
+  @media only screen and (max-width: 991px) {
+    font-size: 20px;
+  }
+
+  @media only screen and (max-width: 767px) {
+    font-size: 18px;
+  }
+
+  &.font-20 {
+    font-size: 20px;
+    line-height: 130%;
+    font-weight: 500;
+
+    @media only screen and (max-width: 991px) {
+      font-size: 18px;
+    }
+
+    @media only screen and (max-width: 767px) {
+      font-size: 16px;
+    }
+  }
+
+  &.top-hdr {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 160%;
+    color: variables.$yellow-67; // 이미 variables 네임스페이스 사용 중
+    margin-bottom: 10px;
+    text-transform: capitalize;
+    @media only screen and (max-width: 767px) {
+      margin-bottom: 8px;
+    }
+  }
+}
+
+h5 {
+  font-size: 18px;
+  line-height: 130%;
+
+  @media only screen and (max-width: 767px) {
+    font-size: 16px;
+  }
+}
+
+h6 {
+  font-size: 16px;
+  line-height: 100%;
+
+  @media only screen and (max-width: 767px) {
+    font-size: 14px;
+  }
+}
+
+.small-container {
+  max-width: 1050px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 16px;
+}
+
+.medium-container {
+  max-width: 1274px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 16px;
+
+  @media only screen and (max-width: 1500px) {
+    max-width: 1200px;
+  }
+}
+
+.container {
+  max-width: 1536px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @media only screen and (max-width: 1536px) {
+    padding: 0 16px;
+  }
+  @media only screen and (max-width: 1500px) {
+    max-width: 1280px;
+  }
+
+  @media only screen and (max-width: 1400px) {
+    max-width: 1200px;
+  }
+}
+
+.cmn-gap {
+  padding: 100px 0;
+
+  @media only screen and (max-width: 991px) {
+    padding: 70px 0;
+  }
+
+  @media only screen and (max-width: 767px) {
+    padding: 32px 0;
+  }
+}
+
+.cmn-main-gap {
+  padding: 150px 0;
+
+  @media only screen and (max-width: 991px) {
+    padding: 80px 0;
+  }
+
+  @media only screen and (max-width: 767px) {
+    padding: 40px 0;
+  }
+}
+
+// .form-group {
+//   margin-bottom: 24px;
+// }
+
+.cmn-top-gap {
+  padding-top: 150px;
+  @media only screen and (max-width: 991px) {
+    padding-top: 80px;
+  }
+  @media only screen and (max-width: 767px) {
+    padding-top: 40px;
+  }
+}
+.cmn-btm-gap {
+  padding-bottom: 150px;
+  @media only screen and (max-width: 991px) {
+    padding-bottom: 80px;
+  }
+  @media only screen and (max-width: 767px) {
+    padding-bottom: 40px;
+  }
+}
+
+.form-control,
+input[type='text'],
+input[type='tel'],
+input[type='password'],
+input[type='email'],
+input[type='date'],
+select,
+textarea {
+  border: 1px solid variables.$white-cf; // 이미 variables 네임스페이스 사용 중
+  font-size: 16px;
+  line-height: 127%;
+  color: variables.$black-33; // 이미 variables 네임스페이스 사용 중
+  padding: 16px;
+  width: 100%;
+  font-family: variables.$default-font; // 이미 variables 네임스페이스 사용 중
+
+  &:disabled {
+    background: variables.$white-fa; // 이미 variables 네임스페이스 사용 중
+  }
+
+  &:focus {
+    box-shadow: none;
+    border-color: variables.$white-cf; // 이미 variables 네임스페이스 사용 중
+    outline: none;
+  }
+
+  &::-webkit-input-placeholder {
+    /* Chrome/Opera/Safari */
+    color: variables.$black-a4; // 이미 variables 네임스페이스 사용 중
+  }
+
+  &::-moz-placeholder {
+    /* Firefox 19+ */
+    color: variables.$black-a4; // 이미 variables 네임스페이스 사용 중
+  }
+
+  &:-ms-input-placeholder {
+    /* IE 10+ */
+    color: variables.$black-a4; // 이미 variables 네임스페이스 사용 중
+  }
+
+  &:-moz-placeholder {
+    /* Firefox 18- */
+    color: variables.$black-a4; // 이미 variables 네임스페이스 사용 중
+  }
+}
+
+.form-group {
+  label {
+    font-weight: 500;
+    color: variables.$black-18; // 이미 variables 네임스페이스 사용 중
+    margin-bottom: 8px;
+    display: block;
+    font-size: 18px;
+    line-height: 130%;
+    text-transform: capitalize;
+
+    @media only screen and (max-width: 767px) {
+      font-size: 16px;
+    }
+
+    span {
+      color: variables.$red-57; // 이미 variables 네임스페이스 사용 중
+      font-size: 14px;
+      line-height: 100%;
+      top: -6px;
+      display: inline-block;
+      position: relative;
+      margin-left: 5px;
+    }
+  }
+}
+
+.form-control,
+input[type='text'],
+input[type='tel'],
+input[type='password'],
+input[type='email'],
+input[type='date'],
+select {
+  height: 52px;
+}
+input[readonly],
+textarea[readonly] {
+  background-color: variables.$white-fa; // 이미 variables 네임스페이스 사용 중
+  color: variables.$white-bd; // 이미 variables 네임스페이스 사용 중
+}
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  outline: none;
+  background-color: transparent;
+  background-image: url(@/assets/icons/select-arrow-blk.svg);
+  background-repeat: no-repeat;
+  background-position: right 23px top 50%;
+  cursor: pointer;
+  padding: 6px 16px;
+  padding-right: 33px;
+  background-size: 16px;
+
+  option {
+    color: #333;
+    font-size: 16px;
+    line-height: 127%;
+    font-weight: 400;
+  }
+
+  &:disabled {
+    background: url(@/assets/icons/select-arrow-blk.svg) no-repeat right 23px top 50%
+      variables.$white-fa; // 이미 variables 네임스페이스 사용 중
+    background-size: 16px;
+  }
+}
+
+.multiselect {
+  border-radius: 0 !important;
+  border: 1px solid variables.$white-cf !important; // 이미 variables 네임스페이스 사용 중
+  .multiselect-placeholder {
+    color: var(--ms-placeholder-color, #333333);
+  }
+  &.is-active {
+    outline: none;
+    box-shadow: none !important;
+  }
+
+  .multiselect-caret {
+    background-color: transparent !important;
+    width: 16px !important;
+    height: 16px !important;
+    cursor: pointer;
+    padding-right: 18px;
+    mask-image: inherit !important;
+    -webkit-mask-image: inherit !important;
+    appearance: none;
+    top: 3px;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-image: url(@/assets/icons/select-arrow-blk.svg);
+      background-repeat: no-repeat;
+      background-size: 16px;
+      width: 16px !important;
+      height: 16px !important;
+    }
+
+    &.is-open {
+      transform: inherit !important;
+    }
+  }
+}
+
+.form_input_check {
+  label {
+    position: relative;
+    margin: 0;
+    padding-left: 23px;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+
+    input[type='checkbox'],
+    input[type='radio'] {
+      visibility: hidden;
+      display: none;
+    }
+
+    span {
+      margin: 0;
+      padding: 0;
+      cursor: pointer;
+      position: static;
+    }
+
+    input[type='checkbox'] + span::before,
+    input[type='radio'] + span::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 16px;
+      height: 16px;
+      border: 1px solid variables.$black-50; // 이미 variables 네임스페이스 사용 중
+      background: transparent;
+      @media only screen and (max-width: 767px) {
+        top: 3px;
+      }
+    }
+
+    input[type='checkbox'] + span::after,
+    input[type='radio'] + span::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 16px;
+      height: 16px;
+      -webkit-transition: all 0.2s ease;
+      transition: all 0.2s ease;
+      background: url(./assets/icons/tick.svg) no-repeat center center; // 상대 경로 확인 필요
+      background-size: 8px;
+      filter: brightness(100);
+      @media only screen and (max-width: 767px) {
+        top: 3px;
+      }
+    }
+
+    input[type='checkbox']:not(:checked) + span::after,
+    input[type='radio']:not(:checked) + span::after {
+      opacity: 0;
+      -webkit-transform: scale(0);
+      transform: scale(0);
+    }
+
+    input[type='checkbox']:checked + span:before,
+    input[type='radio']:checked + span:before {
+      background: #cc6047; // 직접 색상 사용 유지 또는 variables.$red-cc 등으로 대체 고려
+      border-color: #cc6047; // 직접 색상 사용 유지 또는 variables.$red-cc 등으로 대체 고려
+    }
+    input[type='checkbox']:checked + span:after,
+    input[type='radio']:checked + span:after {
+      opacity: 1;
+      -webkit-transform: scale(1);
+      transform: scale(1);
+    }
+
+    input[type='radio'] + span::before,
+    input[type='radio'] + span::after {
+      top: 4px;
+      @media only screen and (max-width: 767px) {
+        top: 3px;
+      }
+    }
+  }
+}
+
+.pb-0 {
+  padding-bottom: 0 !important;
+}
+
+.pt-0 {
+  padding-top: 0 !important;
+}
+
+.mb-0 {
+  margin-bottom: 0 !important;
+}
+
+.mt-60 {
+  margin-top: 60px;
+
+  @media only screen and (max-width: 767px) {
+    margin-top: 32px;
+  }
+}
+.mt-24 {
+  margin-top: 24px;
+}
+
+.mb-32 {
+  margin-bottom: 32px;
+}
+
+.mt-16 {
+  margin-top: 16px;
+}
+
+.col-row {
+  margin: 0 -15px;
+  display: flex;
+  flex-wrap: wrap;
+
+  @media only screen and (max-width: 767px) {
+    margin: 0;
+  }
+}
+
+.col-4 {
+  width: 33.33%;
+  padding: 0 15px;
+  @media only screen and (max-width: 767px) {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+.col-5 {
+  width: 40%;
+  padding: 0 15px;
+  @media only screen and (max-width: 767px) {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+.col-6 {
+  width: 50%;
+  padding: 0 15px;
+
+  @media only screen and (max-width: 767px) {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+.col-7 {
+  width: 60%;
+  padding: 0 15px;
+  @media only screen and (max-width: 767px) {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+.col-12 {
+  width: 100%;
+  padding: 0 15px;
+  @media only screen and (max-width: 767px) {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+.inner-wrapper {
+  padding-top: 76px;
+
+  @media only screen and (max-width: 767px) {
+    padding-top: 48px;
+  }
+}
+
+.breadcrumb-menu {
+  padding: 12px 0;
+  list-style: none;
+
+  ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    li {
+      text-transform: capitalize;
+      font-size: 14px;
+      line-height: 160%;
+      color: variables.$black-66; // 이미 variables 네임스페이스 사용 중
+      font-weight: 400;
+      display: inline-flex;
+      align-items: center;
+      &.breadcrumbLink {
+        color: variables.$black-a4; // 이미 variables 네임스페이스 사용 중
+        cursor: pointer;
+        &:hover {
+          color: variables.$red-cc; // header.$red-cc 에서 variables.$red-cc 로 수정
+        }
+      }
+      &.breadcrumbText {
+        color: variables.$black-66; // 이미 variables 네임스페이스 사용 중
+      }
+    }
+
+    li + li:before {
+      margin: 0 8px;
+      content: '';
+      background-image: url(/src/assets/icons/right-angle.svg); // 절대 경로 확인 필요
+      background-repeat: no-repeat;
+      background-position: center;
+      width: 18px;
+      height: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      @media only screen and (max-width: 767px) {
+        margin: 0 6px;
+        width: 16px;
+        height: 16px;
+      }
+    }
+  }
+}
+
+.text-lft {
+  text-align: left !important;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.uppercase-txt {
+  text-transform: uppercase;
+}
+
+.form-group {
+  margin-bottom: 24px;
+
+  @media only screen and (max-width: 767px) {
+    margin-bottom: 16px;
+  }
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+  @media only screen and (max-width: 767px) {
+    margin-bottom: 10px;
+  }
+}
+
+.mt-20 {
+  margin-top: 20px;
+  @media only screen and (max-width: 767px) {
+    margin-top: 10px;
+  }
+}
+.dp__input_wrap {
+  .dp__clear_icon {
+    right: 20px;
+  }
+}
+.dp__month_year_wrap {
+  // display: flex;
+  // width: 100%;
+  flex-direction: row-reverse;
+}
+
+.dp__outer_menu_wrap {
+  color: variables.$black-222; // 이미 variables 네임스페이스 사용 중
+  .dp__calendar_row {
+    gap: 6px;
+  }
+  .dp__range_end,
+  .dp__range_start {
+    background: variables.$red-cc; // 이미 variables 네임스페이스 사용 중
+  }
+  .dp__active_date {
+    background: variables.$red-cc; // 이미 variables 네임스페이스 사용 중
+    color: variables.$white-ff; // 이미 variables 네임스페이스 사용 중
+  }
+  .dp__icon {
+    fill: #cfcfcf;
+
+    &:hover {
+      fill: #505050;
+    }
+  }
+
+  .dp__inner_nav:hover {
+    background: none;
+  }
+
+  .dp__calendar_wrap {
+    font-family: variables.$default-font; // 이미 variables 네임스페이스 사용 중
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+  }
+  .dp__cell_inner {
+    border-radius: 50%;
+  }
+  .dp__cell_inner,
+  .dp__calendar_header_item {
+    @media screen and (min-width: 375px) {
+      width: 42px;
+      height: 42px;
+    }
+  }
+
+  .dp__calendar_header_separator {
+    display: none;
+  }
+
+  .dp__calendar_header {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+    color: #222722;
+    gap: 6px;
+  }
+
+  .dp__month_year_select {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 130%;
+    color: #222722;
+    text-transform: capitalize;
+
+    @media screen and (max-width: 767px) {
+      font-size: 16px;
+    }
+
+    &:hover {
+      background: none;
+    }
+  }
+
+  button {
+    font-family: variables.$default-font; // 이미 variables 네임스페이스 사용 중
+  }
+
+  .dp__menu {
+    font-family: variables.$default-font; // 이미 variables 네임스페이스 사용 중
+    font-size: 16px;
+    line-height: 160%;
+    color: variables.$black-33; // 이미 variables 네임스페이스 사용 중
+    font-weight: 400;
+    padding: 30px 24px;
+    border-radius: 0;
+    border: 1px solid variables.$white-cf; // 이미 variables 네임스페이스 사용 중
+
+    @media screen and (max-width: 767px) {
+      font-size: 14px;
+    }
+  }
+
+  .dp__month_year_row {
+    margin-bottom: 16px;
+  }
+
+  .dp__today {
+    border: 2px solid variables.$red-cc; // 이미 variables 네임스페이스 사용 중
+    border-radius: 100%;
+    color: variables.$red-cc; // 이미 variables 네임스페이스 사용 중
+    &.dp__active_date {
+      color: variables.$white-ff; // 이미 variables 네임스페이스 사용 중
+    }
+  }
+
+  .dp__action_row {
+    width: 100% !important;
+    margin-top: 15px;
+
+    button {
+      min-width: 90px;
+      padding: 6px 10px;
+      font-size: 14px;
+      line-height: 160%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 0;
+      border: 1px solid transparent;
+
+      &.dp__action_select {
+        background-color: variables.$red-b9; // 이미 variables 네임스페이스 사용 중
+        color: variables.$white-ff; // 이미 variables 네임스페이스 사용 중
+
+        &:hover {
+          background-color: variables.$yellow-67; // 이미 variables 네임스페이스 사용 중
+          color: variables.$white-ff; // 이미 variables 네임스페이스 사용 중
+          border-color: variables.$yellow-67; // 이미 variables 네임스페이스 사용 중
+        }
+      }
+
+      &.dp__action_cancel {
+        background-color: transparent;
+        color: variables.$black-4c; // 이미 variables 네임스페이스 사용 중
+        border: 1px solid variables.$white-cf; // 이미 variables 네임스페이스 사용 중
+
+        &:hover {
+          background-color: variables.$yellow-67; // 이미 variables 네임스페이스 사용 중
+          color: variables.$white-ff; // 이미 variables 네임스페이스 사용 중
+          border-color: variables.$yellow-67; // 이미 variables 네임스페이스 사용 중
+        }
+      }
+    }
+  }
+}
+
+.dp__input_wrap {
+  .dp__icon.dp__input_icon {
+    right: 0;
+    left: auto;
+  }
+
+  input {
+    border: 1px solid variables.$white-cf; // 이미 variables 네임스페이스 사용 중
+    font-size: 16px;
+    line-height: 127%;
+    color: variables.$black-33; // 이미 variables 네임스페이스 사용 중
+    padding: 16px;
+    width: 100%;
+    font-family: 'SUIT'; // 폰트 이름 확인 (variables.$default-font 와 다름)
+    border-radius: 0;
+    height: 52px;
+
+    &::placeholder {
+      color: variables.$black-a4; // 이미 variables 네임스페이스 사용 중
+      opacity: 1;
+    }
+  }
+}
+
+// .multiselect-dropdown{ ... } // 주석 처리됨
+
+// tooltip css
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+  img {
+    margin: 2px 0 0 6px;
+  }
+  .tooltiptext {
+    visibility: hidden;
+    width: 120px;
+    background-color: black;
+    color: #fff;
+    // text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    position: absolute;
+    z-index: 1;
+    bottom: 100%;
+    left: 50%;
+    margin-left: -60px;
+    display: flex;
+    flex-direction: column;
+    // justify-content: center;
+    // align-items: center;
+    top: -30px;
+    &.complaient_category {
+      height: 156px;
+      width: 196px;
+      top: -156px;
+      padding: 5px;
+      line-height: 19px;
+      margin-left: -98px;
+      font-size: 12px;
+    }
+    &.tooltipRight {
+      position: absolute;
+      margin: 0;
+      bottom: 0;
+      left: 30px;
+      right: 0;
+      top: -10px;
+      width: 100%;
+      min-width: 150px;
+      padding: 5px;
+      font-size: 12px;
+      line-height: 16px;
+      display: block;
+    }
+  }
+  &:hover {
+    .tooltiptext {
+      visibility: visible;
+    }
+  }
+}
+
+.uploadContract {
+  display: inline-block;
+  height: 20px;
+}

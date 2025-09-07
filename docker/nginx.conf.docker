@@ -1,0 +1,32 @@
+worker_processes auto;
+
+events {
+  worker_connections 1024;
+}
+
+http {
+  server {
+    listen 80;
+    server_name localhost;
+
+    index index.html;
+    include /etc/nginx/mime.types;
+    default_type application/octet-stream;
+
+    gzip on;
+    gzip_static on;
+    gzip_types text/html text/css application/javascript video/mp4;
+
+    location / {
+      root /usr/share/nginx/html;
+      index index.html;
+      include  /etc/nginx/mime.types;
+      try_files $uri $uri/ /index.html;
+
+      mp4;
+      mp4_buffer_size       1m;
+      mp4_max_buffer_size   5m;
+      mp4_start_key_frame   on;
+    }
+  }
+}

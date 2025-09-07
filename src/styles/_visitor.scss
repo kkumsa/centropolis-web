@@ -1,0 +1,391 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.book-box {
+  position: relative;
+  height: 353px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+
+  @media only screen and (max-width: 767px) {
+    height: 82.92vw;
+  }
+  @media only screen and (max-width: 480px) {
+    height: 64.8vw;
+  }
+
+  &:before {
+    content: '';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: variables.$red-cc;
+    z-index: -1;
+  }
+
+  figure {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0;
+      transition: all 0.3s ease-in-out;
+    }
+  }
+
+  .book-content {
+    max-width: 208px;
+    margin: 0 auto;
+    text-align: center;
+    color: variables.$white-ff;
+    width: 100%;
+
+    .user-ic {
+      max-width: 38px;
+      height: 38px;
+      margin: 0 auto 20px;
+      width: 100%;
+      @media only screen and (max-width: 767px) {
+        margin: 0 auto 10px;
+        max-width: 32px;
+        height: 32px;
+      }
+    }
+
+    h5 {
+      margin-bottom: 8px;
+      line-height: 160%;
+      letter-spacing: inherit;
+      @media only screen and (max-width: 767px) {
+        line-height: 130%;
+      }
+    }
+
+    h4 {
+      font-weight: 500;
+      line-height: 120%;
+    }
+  }
+
+  .book-mall-logo {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    transition: all 0.3s ease-in-out;
+    padding-left: 14px;
+    @media only screen and (max-width: 767px) {
+      padding: 0 10px;
+    }
+    .mall-logo {
+      img {
+        display: inline-block;
+        width: 100%;
+      }
+    }
+
+    .mall-logo-centropolis {
+      text-align: right;
+
+      img {
+        display: inline-block;
+      }
+    }
+  }
+
+  &:hover {
+    figure {
+      img {
+        opacity: 0.2;
+      }
+    }
+
+    .book-mall-logo {
+      display: none;
+    }
+  }
+}
+
+.visitor-mainrow {
+  margin: -10px !important;
+  @media only screen and (max-width: 767px) {
+    margin: -5px 0 !important;
+  }
+  .col-6 {
+    padding: 10px;
+    @media only screen and (max-width: 767px) {
+      padding: 5px 0;
+    }
+    &:nth-child(4n + 2),
+    &:nth-child(4n + 3) {
+      .book-box {
+        &:before {
+          background: variables.$brown-73;
+        }
+      }
+    }
+  }
+}
+
+.reserve-formcontainer {
+  max-width: 498px;
+  margin: 0 auto;
+}
+
+.data-filter-block {
+  .data-filter-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    @media only screen and (max-width: 767px) {
+      flex-direction: column;
+      align-items: baseline;
+      margin-bottom: 16px;
+    }
+    h3 {
+      font-weight: 600;
+      color: variables.$black-18;
+    }
+    .data-select {
+      @media only screen and (max-width: 767px) {
+        margin-top: 16px;
+        width: 100%;
+      }
+      select {
+        padding-top: 16px;
+        padding-bottom: 16px;
+      }
+    }
+  }
+}
+.table-wrapper {
+  @media only screen and (max-width: 1199px) {
+    overflow-x: auto;
+    padding: 0 16px;
+    margin: 0 -16px;
+  }
+  th,
+  td {
+    @media only screen and (max-width: 1199px) {
+      white-space: nowrap;
+    }
+  }
+}
+
+.form-labelup {
+  margin-top: 32px;
+  @media only screen and (max-width: 767px) {
+    margin-top: 16px;
+  }
+}
+
+.sleeping-roomreserve-boxscroll {
+  @media only screen and (max-width: 991px) {
+    overflow-x: auto;
+  }
+}
+.visitors-btn-sec {
+  .visitors-btntab {
+    display: flex;
+    gap: 20px;
+    justify-content: end;
+    @media only screen and (max-width: 767px) {
+      flex-direction: column;
+    }
+    .btn {
+      &.outline {
+        &.outline-red {
+          &:hover {
+            span {
+              svg {
+                path {
+                  fill: variables.$white-ff;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    span {
+      display: inline-block;
+      margin-right: 8px;
+    }
+  }
+}
+.visit-timesec {
+  position: relative;
+  .visit-reserve-select {
+    border: 1px solid variables.$white-cf;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 99;
+    background: variables.$white-ff;
+    .visit-reserve-header {
+      text-align: center;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      .inactive-arrow {
+        opacity: 0.5;
+      }
+    }
+    .visit-optionbox {
+      display: flex;
+
+      height: 300px;
+      overflow-y: scroll;
+      align-items: center;
+      text-align: center;
+      flex-wrap: wrap;
+      padding: 20px 80px 40px;
+      margin: 0px;
+      @media only screen and (max-width: 991px) {
+        padding: 0 40px 40px;
+        margin: -10px;
+      }
+      .visit-option-item {
+        width: 33.33%;
+        padding: 15px;
+        @media only screen and (max-width: 991px) {
+          padding: 10px;
+        }
+        span {
+          border: 1px solid variables.$red-cc;
+          background: variables.$white-ff;
+          color: variables.$red-cc;
+          height: 34px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 14px;
+          line-height: 160%;
+          padding: 6px 10px;
+          cursor: pointer;
+        }
+        &.visit-optionactive {
+          span {
+            background: variables.$red-cc;
+            color: variables.$white-ff;
+          }
+        }
+      }
+    }
+  }
+
+  .time-visit {
+    border: 1px solid variables.$white-cf;
+    font-size: 16px;
+    line-height: 127%;
+    color: variables.$black-33;
+    width: 100%;
+    font-family: 'SUIT';
+    background-image: url(/src/assets/icons/select-arrow-blk.svg);
+    background-repeat: no-repeat;
+    background-position: right 23px top 50%;
+    cursor: pointer;
+    padding: 6px 16px;
+    padding-right: 33px;
+    background-size: 16px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+.visit-timesec .visit-reserve-select {
+  width: 100%;
+}
+.form-group {
+  label {
+    position: relative;
+    .tooltip {
+      position: static;
+      .tooltiptext.complaient_category {
+        width: auto;
+        height: auto;
+        top: -30px;
+        padding: 5px 10px;
+        bottom: auto;
+        left: 0;
+        margin-left: 0;
+      }
+    }
+  }
+}
+.radio-list {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  // padding-top: 10px;
+}
+.form-group {
+  .radio-input {
+    display: block;
+    position: relative;
+    padding-left: 23px;
+    margin-bottom: 0;
+    cursor: pointer;
+    user-select: none;
+    span {
+      color: #181818;
+      line-height: 130%;
+      font-size: 14px;
+      margin-left: 0;
+    }
+    input {
+      position: absolute;
+      opacity: 0;
+      cursor: pointer;
+    }
+    .checkmark {
+      position: absolute;
+      top: -2px;
+      left: 0;
+      width: 16px;
+      height: 16px;
+      border: 1px solid #505050;
+      border-radius: 50%;
+      &:after {
+        content: '';
+        position: absolute;
+        display: none;
+        top: 2px;
+        left: 2px;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: #cc6047;
+      }
+    }
+  }
+  .radio-input input:checked ~ .checkmark {
+    border-color: #cc6047;
+  }
+  .radio-input input:checked ~ .checkmark:after {
+    display: block;
+  }
+}
+.multiselect .multiselect-tag-remove {
+  padding: 0px;
+}
+.multiselect .multiselect-tag {
+  font-size: 10px;
+  line-height: 0.8;
+}
+.multiselect-tags {
+  margin: var(--ms-tag-my, 0.6rem) 0 0 !important;
+}

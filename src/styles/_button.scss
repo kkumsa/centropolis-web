@@ -1,0 +1,124 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.full-btn {
+  width: 100%;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 16px;
+  background-color: variables.$red-b9; // 네임스페이스 추가
+  min-width: 240px;
+  font-weight: 500;
+  line-height: 100%;
+  color: variables.$white-ff; // 네임스페이스 추가
+  position: relative;
+  border: 1px solid transparent;
+  position: relative;
+  z-index: 1;
+  height: 42px;
+  text-transform: capitalize;
+  @media only screen and (max-width: 767px) {
+    font-size: 16px;
+  }
+  &.btn-mbl {
+    @media only screen and (max-width: 767px) {
+      min-width: 100%;
+    }
+  }
+  &.small {
+    min-width: 130px;
+    &.btn-mbl {
+      @media only screen and (max-width: 767px) {
+        min-width: 100%;
+      }
+    }
+  }
+  &.tiny {
+    min-width: 100px;
+  }
+  &.secondary-btn {
+    background-color: variables.$yellow-67; // 네임스페이스 추가
+    min-width: 116px;
+    padding: 10px 16px;
+    font-size: 14px;
+    line-height: 160%;
+    &:after {
+      background-color: variables.$red-b9; // 네임스페이스 추가
+    }
+    &:hover {
+      border-color: variables.$red-b9; // 네임스페이스 추가
+    }
+  }
+
+  &::after {
+    background-color: variables.$yellow-67; // 네임스페이스 추가
+    position: absolute;
+    content: '';
+    left: auto;
+    right: 0;
+    transition: 0.5s;
+    width: 0;
+    z-index: 1;
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+  }
+
+  &:hover {
+    color: variables.$white-ff; // 네임스페이스 추가
+    border-color: variables.$yellow-67; // 네임스페이스 추가
+
+    &::after {
+      left: 0;
+      right: auto;
+      width: 100%;
+    }
+  }
+
+  &.outline {
+    background-color: transparent;
+    color: variables.$black-4c; // 네임스페이스 추가
+    border: 1px solid variables.$white-cf; // 네임스페이스 추가
+    &.disable {
+      color: variables.$white-cf; // 네임스페이스 추가
+      cursor: not-allowed;
+      &:hover {
+        border-color: variables.$white-cf !important; // 네임스페이스 추가
+        color: variables.$white-cf; // 네임스페이스 추가
+        &::after {
+          background-color: transparent;
+          width: 0;
+        }
+      }
+    }
+    &.small {
+      min-width: 130px;
+      &.btn-mbl {
+        @media only screen and (max-width: 767px) {
+          min-width: 100%;
+        }
+      }
+    }
+    &.outline-red {
+      border-color: variables.$red-b9; // 네임스페이스 추가
+      color: variables.$red-b9; // 네임스페이스 추가
+      &::after {
+        background-color: variables.$red-cc; // 네임스페이스 추가
+      }
+      &:hover {
+        border-color: variables.$red-cc !important; // 네임스페이스 추가
+        color: variables.$white-ff; // 네임스페이스 추가
+      }
+    }
+    &.deadline-btn {
+      color: variables.$white-cf; // 네임스페이스 추가
+    }
+    &:hover {
+      border-color: variables.$yellow-67 !important; // 네임스페이스 추가
+      color: variables.$white-ff; // 네임스페이스 추가
+    }
+  }
+}

@@ -1,0 +1,209 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.serv-otr {
+  display: flex;
+  margin: -10px;
+  margin-bottom: 30px;
+  text-align: center;
+  @media only screen and (max-width: 767px) {
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+  }
+  .serv-box {
+    padding: 10px;
+    width: 100%;
+    .serv-innr {
+      border: 1px solid variables.$white-e0;
+      min-height: 138px;
+      padding: 32px;
+      background: variables.$white-ff;
+      @media only screen and (max-width: 991px) {
+        padding: 24px;
+      }
+      figure {
+        min-height: 42px;
+        margin-bottom: 16px;
+        img {
+          max-width: 42px;
+        }
+      }
+      img {
+        display: inline-block;
+      }
+      p {
+        font-weight: 500;
+        line-height: 100%;
+        color: variables.$black-4c;
+        text-transform: capitalize;
+      }
+    }
+  }
+}
+.my-page-otr {
+  border: 1px solid variables.$white-e0;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: variables.$white-ff;
+  padding: 40px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  @media only screen and (max-width: 991px) {
+    padding: 24px;
+  }
+  .my-page-innr {
+    width: calc(100% / 3);
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-right: 1px solid variables.$white-e0;
+    padding: 0px 32px 0px;
+    &:last-child {
+      @media only screen and (max-width: 767px) {
+        padding-bottom: 0;
+        margin-bottom: 0;
+        border-bottom: 0;
+      }
+    }
+    @media only screen and (max-width: 767px) {
+      width: 100%;
+      padding: 0 0 24px;
+      margin-bottom: 24px;
+      border-right: 0;
+      border-bottom: 1px solid variables.$white-e0;
+      display: block;
+    }
+    .my-page-left {
+      width: calc(100% - 80px);
+      @media only screen and (max-width: 767px) {
+        width: 100%;
+      }
+      figure {
+        min-height: 42px;
+        margin-bottom: 16px;
+        img {
+          max-width: 42px;
+        }
+      }
+      h4 {
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 130%;
+        color: variables.$black-4c;
+        @media only screen and (max-width: 991px) {
+          font-size: 16px;
+        }
+        &.mb-8 {
+          margin-bottom: 8px;
+          font-weight: 500;
+        }
+        span {
+          color: variables.$red-b9;
+          margin-right: 2px;
+        }
+        em {
+          font-style: normal;
+          color: variables.$black-18;
+        }
+      }
+    }
+    .right-link {
+      display: flex;
+      align-items: center;
+      font-size: 16px;
+      line-height: 130%;
+      color: variables.$black-82;
+      text-transform: capitalize;
+      @media only screen and (max-width: 991px) {
+        font-size: 14px;
+      }
+      @media only screen and (max-width: 767px) {
+        margin-top: 20px;
+        justify-content: space-between;
+      }
+      img {
+        margin-left: 8px;
+      }
+    }
+    &:first-child {
+      padding-left: 0;
+    }
+    &:last-child {
+      padding-right: 0;
+      border-right: 0;
+    }
+  }
+}
+
+.mt-24 {
+  margin-top: 24px;
+}
+.table-hdr {
+  line-height: 130%;
+  font-weight: 600;
+  color: variables.$black-18;
+  margin-bottom: 24px;
+  @media only screen and (max-width: 767px) {
+    margin-bottom: 16px;
+  }
+}
+.tble-sub-hdr {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 130%;
+  color: variables.$black-33;
+  margin-bottom: 16px;
+  text-transform: capitalize;
+  @media only screen and (max-width: 767px) {
+    font-size: 16px;
+  }
+  span {
+    color: variables.$red-cc;
+    margin: 0 2px 0 8px;
+  }
+}
+
+.personal-cmnhead {
+  h3 {
+    &.flx {
+      display: flex;
+      align-items: center;
+    }
+    .cmnhead-sub {
+      color: variables.$red-cc;
+      margin-left: 20px;
+      @media only screen and (max-width: 767px) {
+        margin-left: 10px;
+      }
+    }
+  }
+}
+.gx-top {
+  padding-bottom: 60px;
+  margin-bottom: 60px;
+  border-bottom: 1px solid variables.$white-cf;
+  @media only screen and (max-width: 767px) {
+    padding-bottom: 32px;
+    margin-bottom: 32px;
+  }
+}
+
+.cursor-point {
+  cursor: pointer;
+}
+select {
+  text-transform: capitalize;
+}
+.t-black {
+  color: variables.$black-33;
+}
+.wrapperKo {
+  .my-page-otr {
+    .my-page-innr {
+      .my-page-left {
+        width: auto;
+      }
+    }
+  }
+}

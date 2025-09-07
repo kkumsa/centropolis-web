@@ -1,0 +1,594 @@
+@use 'variables';
+
+// Amenities Common
+.amenities-title {
+  padding: 50px 0 60px 0;
+}
+@media screen and (max-width: 767px) {
+  .amenities-title {
+    padding: 30px 0 30px 0;
+  }
+}
+
+// ************************
+// ********** AmenitiesHome
+// ************************
+.tenants-list-container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 0px;
+}
+
+@media screen and (max-width: 767px) {
+  .tenants-list-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+.tenant-item {
+  display: flex;
+}
+
+.tenant-item .tenant-image-wrapper,
+.tenant-item .tenant-content-wrapper {
+  flex: 1;
+}
+
+@media screen and (max-width: 767px) {
+  .tenant-item {
+    flex-direction: column;
+  }
+  .tenant-item .tenant-image-wrapper {
+    order: 1;
+    height: auto;
+  }
+  //   .tenant-item .tenant-image-wrapper .tenants-box {
+  //     height: 60vw;
+  //     max-height: 300px;
+  //   }
+  .tenant-item .tenant-content-wrapper {
+    order: 2;
+  }
+  .tenant-item .tenant-content-wrapper .tenants-box {
+    height: 60vw;
+    min-height: 200px;
+  }
+  .tenant-item .tenant-content-wrapper .tenants-box:before {
+    background-color: transparent;
+  }
+}
+
+.tenants-box {
+  box-sizing: border-box;
+  background-color: variables.$white-f2;
+  position: relative;
+  min-height: 327px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 40px 60px 40px 60px;
+}
+@media screen and (max-width: 767px) {
+  .tenants-box {
+    padding: 30px 30px 30px 30px;
+    // height: 60vw;
+  }
+}
+.tenants-box:before {
+  content: '';
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+.tenants-box figure {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.tenants-box figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.tenants-box .tenants-content {
+  box-sizing: border-box;
+  padding: 10px 10px;
+  text-align: left;
+  color: variables.$red-b9;
+  background-color: transparent;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+@media screen and (max-width: 767px) {
+  .tenants-box .tenants-content {
+    padding: 5px 5px;
+    text-align: left;
+    background-color: transparent;
+  }
+}
+.tenant-content-wrapper > .tenants-box:not(:has(figure)) .tenants-content {
+  background-color: transparent;
+}
+.tenants-box .tenants-content .btn-group {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 20px;
+}
+.tenants-box .tenants-content .btn-group .btn {
+  width: 100%;
+  min-width: auto;
+}
+@media screen and (max-width: 767px) {
+  .tenants-box .tenants-content .btn-group {
+    flex-direction: row;
+    gap: 10px;
+  }
+  .tenants-box .tenants-content .btn-group .btn {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+// ***************************
+// ********** Amenities - info
+// ***************************
+.amenities-info-container {
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 130px;
+}
+.amenity-item {
+  display: flex;
+}
+.amenities-content {
+  display: flex; // 데스크톱 기본값
+
+  .lounge-title-column {
+    flex: 0 0 510px; // 데스크톱: 너비 450px 고정
+    padding: 0;
+  }
+
+  .lounge-title-column h5 {
+    font-size: 22px;
+    color: #222222;
+    word-break: keep-all; // 한글의 경우 단어 단위 줄바꿈 (필요시)
+    overflow-wrap: break-word; // 긴 영어 단어 등 줄바꿈
+  }
+
+  .lounge-content-column {
+    flex: 1;
+  }
+
+  .lounge-content-column .lounge-description {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 0px;
+  }
+
+  .lounge-content-column .info-item h2 {
+    font-size: 14px;
+    font-weight: bold;
+    color: #666666;
+    margin-top: 30px;
+    margin-bottom: 0px;
+  }
+
+  .lounge-content-column .info-item p {
+    font-size: 14px;
+    color: #666666;
+  }
+
+  // --- 모바일 스타일 수정 ---
+  @media screen and (max-width: 767px) {
+    display: block; // 컬럼들을 세로로 쌓음
+    .lounge-title-column {
+      width: 100%; // 부모 너비만큼 차지하도록 변경
+      flex-basis: auto; // 데스크톱에서 설정된 flex-basis 초기화
+      margin-bottom: 15px; // 서브타이틀과 다음 내용 사이 간격 (필요시)
+    }
+    .lounge-content-column {
+      width: 100%; // 부모 너비만큼 차지
+    }
+    .lounge-content-column .info-item h2 {
+      margin-top: 20px;
+    }
+  }
+}
+
+// **********************************
+// ********** Amenities - info
+// ********** 유형 1: 이미지만 전체 너비
+// **********************************
+.amenity-item.layout-full-image {
+  background-color: variables.$white-fb;
+}
+.amenity-item.layout-full-image .amenity-image-wrapper {
+  width: 100%;
+}
+.amenity-item.layout-full-image .amenity-image-wrapper .amenities-box {
+  height: 350px;
+}
+.amenity-item.layout-full-image .amenity-image-wrapper .amenities-box figure,
+.amenity-item.layout-full-image .amenity-image-wrapper .amenities-box picture img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+@media screen and (max-width: 767px) {
+  .amenity-item.layout-full-image .amenity-image-wrapper .amenities-box {
+    min-height: 250px;
+    background-color: variables.$white-fb;
+  }
+}
+.amenity-item.layout-full-image .amenity-content-wrapper {
+  display: none;
+}
+
+// Amenities - info - 유형 2: 텍스트만 전체 너비
+.amenity-item.layout-text-only .amenity-content-wrapper {
+  width: 100%;
+}
+.amenity-item.layout-text-only .amenity-content-wrapper .amenities-box {
+  background-color: transparent;
+  min-height: 100px;
+  padding: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.amenity-item.layout-text-only .amenity-content-wrapper .amenities-content {
+  text-align: left;
+}
+.amenity-item.layout-text-only .amenity-content-wrapper .amenities-content h5 {
+  margin-bottom: 10px;
+}
+.amenity-item.layout-text-only .amenity-content-wrapper .amenities-content p {
+  line-height: 1.6;
+}
+.amenity-item.layout-text-only .amenity-image-wrapper {
+  display: none;
+}
+
+// ***********************************************************
+// ********** Amenities - info
+// ********** 유형 3: 텍스트 좌측 (40%), 이미지 우측 (60%) - PC 기준
+// ***********************************************************
+.amenity-item.layout-text-left-image-right {
+  flex-direction: row;
+  align-items: stretch;
+  background-color: variables.$white-f2;
+}
+.amenity-item.layout-text-left-image-right .amenity-content-wrapper {
+  flex-basis: 40%;
+  background-color: variables.$white-f2;
+  display: flex;
+}
+.amenity-item.layout-text-left-image-right .amenity-content-wrapper .amenities-box {
+  padding: 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.amenity-item.layout-text-left-image-right .amenity-content-wrapper .amenities-content {
+  text-align: left;
+}
+.amenity-item.layout-text-left-image-right .amenity-image-wrapper {
+  flex-basis: 60%;
+}
+.amenity-item.layout-text-left-image-right .amenity-image-wrapper .amenities-box {
+  height: 500px;
+}
+.amenity-item.layout-text-left-image-right .amenity-image-wrapper .amenities-box figure,
+.amenity-item.layout-text-left-image-right .amenity-image-wrapper .amenities-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media screen and (max-width: 767px) {
+  .amenity-item.layout-text-left-image-right {
+    flex-direction: column;
+  }
+  .amenity-item.layout-text-left-image-right .amenity-content-wrapper {
+    order: 1;
+    flex-basis: auto;
+  }
+  .amenity-item.layout-text-left-image-right .amenity-content-wrapper .amenities-box {
+    min-height: fit-content;
+  }
+  .amenity-item.layout-text-left-image-right .amenity-image-wrapper {
+    order: 2;
+    flex-basis: auto;
+  }
+  .amenity-item.layout-text-left-image-right .amenity-image-wrapper .amenities-box {
+    height: 220px;
+  }
+}
+// ***********************************************************
+// ********** Amenities - info
+// ********** 유형 4: 이미지 좌측 (40%), 텍스트 우측 (60%) - PC 기준
+// ***********************************************************
+.amenity-item.layout-image-left-text-right {
+  flex-direction: row;
+  align-items: stretch;
+}
+.amenity-item.layout-image-left-text-right .amenity-image-wrapper {
+  flex-basis: 50%;
+}
+.amenity-item.layout-image-left-text-right .amenity-image-wrapper .amenities-box {
+  height: 650px;
+}
+.amenity-item.layout-image-left-text-right .amenity-image-wrapper .amenities-box figure,
+.amenity-item.layout-image-left-text-right .amenity-image-wrapper .amenities-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.amenity-item.layout-image-left-text-right .amenity-content-wrapper {
+  flex-basis: 50%;
+  background-color: variables.$white-f2;
+  display: flex;
+}
+.amenity-item.layout-image-left-text-right .amenity-content-wrapper .amenities-box {
+  padding: 30px;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.amenity-item.layout-image-left-text-right .amenity-content-wrapper .amenities-content {
+  text-align: left;
+}
+@media screen and (min-width: 767px) and (max-width: 1024px) {
+  .amenity-item.layout-image-left-text-right .amenity-image-wrapper .amenities-box {
+    height: 437px;
+  }
+}
+@media screen and (max-width: 767px) {
+  .amenity-item.layout-image-left-text-right {
+    flex-direction: column;
+  }
+  .amenity-item.layout-image-left-text-right .amenity-image-wrapper {
+    order: 1;
+    flex-basis: auto;
+  }
+  .amenity-item.layout-image-left-text-right .amenity-image-wrapper .amenities-box {
+    height: 720px;
+  }
+  .amenity-item.layout-image-left-text-right .amenity-content-wrapper {
+    order: 2;
+    flex-basis: auto;
+  }
+  .amenity-item.layout-image-left-text-right .amenity-content-wrapper .amenities-box {
+    min-height: 150px;
+  }
+}
+
+.amenity-item .amenity-image-wrapper,
+.amenity-item .amenity-content-wrapper {
+  flex: 1;
+}
+
+@media screen and (max-width: 767px) {
+  .amenity-item {
+    flex-direction: column;
+  }
+  .amenity-item .amenity-image-wrapper {
+    order: 1;
+    height: auto;
+  }
+  //   .amenity-item .amenity-image-wrapper .amenities-box {
+  //     height: 60vw;
+  //     max-height: 300px;
+  //   }
+  .amenity-item .amenity-content-wrapper {
+    order: 2;
+  }
+  .amenity-item .amenity-content-wrapper .amenities-box {
+    height: 60vw;
+    min-height: 200px;
+  }
+  .amenity-item .amenity-content-wrapper .amenities-box:before {
+    background-color: transparent;
+  }
+}
+
+.amenities-box {
+  box-sizing: border-box;
+  background-color: variables.$white-f2;
+  position: relative;
+  // min-height: 327px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 40px 60px 40px 60px;
+}
+@media screen and (max-width: 767px) {
+  .amenities-box {
+    padding: 30px 30px 30px 30px;
+    // height: 60vw;
+  }
+}
+.amenities-box:before {
+  content: '';
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+.amenities-box figure {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.amenities-box figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.amenities-box .amenities-content {
+  box-sizing: border-box;
+  padding: 10px 10px;
+  text-align: left;
+  color: variables.$red-b9;
+  background-color: transparent;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+@media screen and (max-width: 767px) {
+  .amenities-box .amenities-content {
+    padding: 5px 5px;
+    text-align: left;
+    background-color: transparent;
+  }
+}
+.amenity-content-wrapper > .amenities-box:not(:has(figure)) .amenities-content {
+  background-color: transparent;
+}
+.amenities-box .amenities-content .btn-group {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 20px;
+}
+.amenities-box .amenities-content .btn-group .btn {
+  width: 100%;
+  min-width: auto;
+}
+@media screen and (max-width: 767px) {
+  .amenities-box .amenities-content .btn-group {
+    flex-direction: row;
+    gap: 10px;
+  }
+  .amenities-box .amenities-content .btn-group .btn {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+// **************************************************
+// **********  Amenities - Wellness Tab - pt, golf
+// **************************************************
+.tenants-wellness-container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 50px;
+}
+
+@media screen and (max-width: 767px) {
+  .tenants-wellness-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+.wellness-item {
+  display: flex;
+}
+
+.wellness-item .wellness-image-wrapper,
+.wellness-item .wellness-content-wrapper {
+  flex: 1;
+}
+
+@media screen and (max-width: 767px) {
+  .wellness-item {
+    flex-direction: column;
+  }
+  .wellness-item .wellness-image-wrapper {
+    order: 1;
+    height: auto;
+  }
+  .wellness-item .wellness-content-wrapper {
+    order: 2;
+  }
+  .wellness-item .wellness-content-wrapper .wellness-box {
+    // height: 60vw;
+    min-height: fit-content;
+  }
+  .wellness-item .wellness-content-wrapper .wellness-box:before {
+    background-color: transparent;
+  }
+}
+
+.wellness-box {
+  box-sizing: border-box;
+  background-color: #fff;
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 40px 60px 40px 60px;
+}
+
+@media screen and (max-width: 767px) {
+  .wellness-box {
+    padding: 30px 30px 0px 30px;
+    // height: 60vw;
+  }
+}
+.wellness-box:before {
+  content: '';
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+.wellness-box figure {
+  width: 100%;
+  height: 500px;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.wellness-box figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.wellness-box .wellness-content {
+  box-sizing: border-box;
+  padding: 10px 10px;
+  text-align: left;
+  color: variables.$red-b9;
+  background-color: transparent;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+@media screen and (max-width: 767px) {
+  .wellness-box .wellness-content {
+    padding: 5px 5px;
+    text-align: left;
+    background-color: transparent;
+  }
+}
+.tenant-content-wrapper > .wellness-box:not(:has(figure)) .wellness-content {
+  background-color: transparent;
+}

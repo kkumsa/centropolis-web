@@ -1,0 +1,42 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.qr-code-block {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.qr-code-blockinner {
+  max-width: 672px;
+  margin: 0 auto;
+  @media only screen and (max-width: 991px) {
+    padding: 40px 16px;
+  }
+  h2 {
+    font-weight: 700;
+    color: variables.$black-18;
+  }
+  .qr-img {
+    max-width: 207px;
+    margin: 0 auto 60px;
+    @media only screen and (max-width: 767px) {
+      margin: 0 auto 32px;
+    }
+    img {
+      width: 100%;
+    }
+  }
+  .qr-content {
+    padding: 0px 114px;
+    @media only screen and (max-width: 767px) {
+      padding: 0 16px;
+    }
+    p {
+      font-size: 18px;
+      color: variables.$black-66;
+      @media only screen and (max-width: 767px) {
+        font-size: 16px;
+      }
+    }
+  }
+}

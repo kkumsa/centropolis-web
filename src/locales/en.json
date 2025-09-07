@@ -1,0 +1,2072 @@
+{
+    "lang": {
+        "langId": "en"
+    },
+    "datePicker": {
+        "cancel": "Cancel",
+        "select": "Select"
+    },
+    "CONSENT": {
+        "Description": "<div> <p>■ Purpose of collection and use of personal information</p> <p> The Centropolis Building ('Centropolis') complies with the Personal Information Protection Act and the Information and Communication Network Utilization Promotion and Information Protection Act, and has the following policies to protect users' personal information, rights and interests, and handle users' grievances related to personal information. This policy is subject to change according to the policy of revision or recall of laws. </p> <ul> <li> Items of personal information to be collected </li> <li> Collection items <p>This service is freely accessible without a separate membership process. However, some personal information is collected only in case of lease inquiries. </p> <p>The personal information collected by Centropolis is as follows.</p> <p>Required Items Name, Email, Contact</p> </li> <li> Collection method <p>Centropolis collects personal information through voluntary provision during the user's service use process. </p> </li> </ul> <ul> <li> Sharing and provision of collected personal information<br> In principle, Centropolis does not provide users' personal information to the outside world. However, exceptions are made when there is a request from an investigative agency in accordance with the provisions of the law or in accordance with the procedures and methods prescribed by the law for the purpose of investigation. </li> <li> Consignment of personal information handling<br>Centropolis provides and entrusts the following tasks in relation to the processing of personal information, and stipulates necessary matters for the safe management of personal information when providing and entrusting contracts in accordance with relevant laws. We will notify you on the website if there is any change in the entrusted person and the contents of the entrusted work in the future. <br>Development and operation of the system to provide design with services, and system monitoring of the affairs entrusted to the entrusted company </li> <li> Retention and use period of collected personal information<br>Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved. <br>However, the following information shall be preserved for the period specified for the following reasons. <ul> <li> Reasons for holding information under relevant laws and regulations </li> <li>Web Site Visit History</li> <li>Reason for preservation: Communication Secret Protection Act</li> <li>Preservation period: 3 months</li> </ul> </li> <li> Reason for holding information according to Centropolis internal policy </li> <li>Personal information of the user of the lease inquiry</li> <li>Reason for preservation: Identify yourself, provide customized services, and ensure smooth communication channels</li> <li>Preservation period: Until consent is withdrawn</li> </ul> <ul> <li> Procedures and methods for destroying personal information<br>In principle, Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved. </li> <li> Revocation procedure <br>This personal information shall not be used for any purpose other than to be retained unless consent is obtained from the law or members.)</li> <li> How to destroy it<br> The destruction method is to destroy personal information printed on paper through a shredder or incineration, permanently delete personal information stored in an electronic file form so that it cannot be restored, and physically and completely shred the storage medium. </li> </ul> <ul> <li> Matters concerning the installation, operation, and rejection of an automatic personal information collection device<br> Centropolis can save cookies to the user's browser files. A cookie is a small computer file that the server uses to analyze users' Internet usage habits. Cookies cannot collect personal information, but they can only collect information about users' Internet habits. The information collected in this way cannot identify the user or contact the user. If you wish to prohibit the use of cookies, you may not be able to use them in your browser, but some of the features of the services provided may not work. </li> <li> encryption of personal information <br> Members' personal information is encrypted and stored and managed. In addition, sensitive data is protected with separate security features, such as encryption when storing and sending. </li> <li> Minimize personal information handling staff<br> Personal information handling staff are limited to the person in charge, and they are regularly updated with a separate password, and management measures are implemented to comply with the privacy policy, such as acquiring new security technologies and providing regular training on privacy obligations. </li> </ul> <p> Personal information protection manager or department in charge of personal information Centropolis designates related departments and personal information protection managers as follows to protect users' personal information and handle complaints related to personal information.<br> </p> <p> Personal information protection manager: Manager of the Centropolis operation team </p> <p> Person in charge of personal information management: Centropolis operation team</p> <p> Email: <a href='mailto:{email}' target='_blank'>{email}</a></p>  <p> You can report any personal information protection complaints arising from using Centropolis' service to the person in charge of personal information protection or the department in charge. </p> <p> Centropolis will respond promptly to users' reports.</p> <p>If you need to report or consult other personal information infringement, please contact the institution below.</p> <ul> <li>Personal Information Infringement Reporting Center (privacy.kisa.or.kr/ 118) </li> <li>Cyber Investigation Division of the Scientific Investigation Department of the Supreme Prosecutors' Office (cybercid.spo.go.kr/ 1301 without a national number)</li> <li>Cyber Security Bureau of the National Police Agency (cyberbureau.police.go.kr/ 182)</li> </ul> <p>Obligation to notify<br>If the contents are added, deleted, or modified according to the government's policy or security technology change, it will be notified through the website at least seven days before the revision. <br>Enforcement date: November 4, 2019</p> </div> "
+    },
+    "LOGIN": {
+        "TEAreservationsystem": "T.E.A. RESERVATION SYSTEM",
+        "LoginTitle": "Log In",
+        "LoginDescription": "This service is exclusively for Centropolis tenants and managers.<br> You are not allowed to voluntarily sign-up to use the service <br> Please get approval from your company’s tenant manager ",
+        "Placeholder": {
+            "Id": "ID",
+            "Password": "Password"
+        },
+        "SaveInformation": "Save Log-in Information",
+        "SignUp": "Sign-up",
+        "FindId": "Find id",
+        "ResetPassword": "Reset Password",
+        "LoginBtn": "Log In",
+        "ServiceInquiryTitle": "Service use inquiry",
+        "ServiceNumber": "TEL : 02-6370-5151, 5152"
+    },
+    "SIGNUP": {
+        "SignUpTitle": "Sign up as a resident company",
+        "SignUpSubTitle": "Sign Up",
+        "RequirdFormMsg": "Mark is a mandatory input field.",
+        "ConsentTitle": "Consent to collection and use of personal information",
+        "ConsentDescription": "<div> <p>■ Purpose of collection and use of personal information</p> <p> The Centropolis Building ('Centropolis') complies with the Personal Information Protection Act and the Information and Communication Network Utilization Promotion and Information Protection Act, and has the following policies to protect users' personal information, rights and interests, and handle users' grievances related to personal information. This policy is subject to change according to the policy of revision or recall of laws. </p> <ul> <li> Items of personal information to be collected </li> <li> Collection items <p>This service is freely accessible without a separate membership process. However, some personal information is collected only in case of lease inquiries. </p> <p>The personal information collected by Centropolis is as follows.</p> <p>Required Items Name, Email, Contact</p> </li> <li> Collection method <p>Centropolis collects personal information through voluntary provision during the user's service use process. </p> </li> </ul> <ul> <li> Sharing and provision of collected personal information<br> In principle, Centropolis does not provide users' personal information to the outside world. However, exceptions are made when there is a request from an investigative agency in accordance with the provisions of the law or in accordance with the procedures and methods prescribed by the law for the purpose of investigation. </li> <li> Consignment of personal information handling<br>Centropolis provides and entrusts the following tasks in relation to the processing of personal information, and stipulates necessary matters for the safe management of personal information when providing and entrusting contracts in accordance with relevant laws. We will notify you on the website if there is any change in the entrusted person and the contents of the entrusted work in the future. <br>Development and operation of the system to provide design with services, and system monitoring of the affairs entrusted to the entrusted company </li> <li> Retention and use period of collected personal information<br>Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved. <br>However, the following information shall be preserved for the period specified for the following reasons. <ul> <li> Reasons for holding information under relevant laws and regulations </li> <li>Web Site Visit History</li> <li>Reason for preservation: Communication Secret Protection Act</li> <li>Preservation period: 3 months</li> </ul> </li> <li> Reason for holding information according to Centropolis internal policy </li> <li>Personal information of the user of the lease inquiry</li> <li>Reason for preservation: Identify yourself, provide customized services, and ensure smooth communication channels</li> <li>Preservation period: Until consent is withdrawn</li> </ul> <ul> <li> Procedures and methods for destroying personal information<br>In principle, Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved. </li> <li> Revocation procedure <br>This personal information shall not be used for any purpose other than to be retained unless consent is obtained from the law or members.)</li> <li> How to destroy it<br> The destruction method is to destroy personal information printed on paper through a shredder or incineration, permanently delete personal information stored in an electronic file form so that it cannot be restored, and physically and completely shred the storage medium. </li> </ul> <ul> <li> Matters concerning the installation, operation, and rejection of an automatic personal information collection device<br> Centropolis can save cookies to the user's browser files. A cookie is a small computer file that the server uses to analyze users' Internet usage habits. Cookies cannot collect personal information, but they can only collect information about users' Internet habits. The information collected in this way cannot identify the user or contact the user. If you wish to prohibit the use of cookies, you may not be able to use them in your browser, but some of the features of the services provided may not work. </li> <li> encryption of personal information <br> Members' personal information is encrypted and stored and managed. In addition, sensitive data is protected with separate security features, such as encryption when storing and sending. </li> <li> Minimize personal information handling staff<br> Personal information handling staff are limited to the person in charge, and they are regularly updated with a separate password, and management measures are implemented to comply with the privacy policy, such as acquiring new security technologies and providing regular training on privacy obligations. </li> </ul> <p> Personal information protection manager or department in charge of personal information Centropolis designates related departments and personal information protection managers as follows to protect users' personal information and handle complaints related to personal information.<br> </p> <p> Personal information protection manager: Manager of the Centropolis operation team </p> <p> Person in charge of personal information management: Centropolis operation team</p> <p> Email: <a href='mailto:' target='_blank'></a> </p> <p> You can report any personal information protection complaints arising from using Centropolis' service to the person in charge of personal information protection or the department in charge. </p> <p> Centropolis will respond promptly to users' reports.</p> <p>If you need to report or consult other personal information infringement, please contact the institution below.</p> <ul> <li>Personal Information Infringement Reporting Center (privacy.kisa.or.kr/ 118) </li> <li>Cyber Investigation Division of the Scientific Investigation Department of the Supreme Prosecutors' Office (cybercid.spo.go.kr/ 1301 without a national number)</li> <li>Cyber Security Bureau of the National Police Agency (cyberbureau.police.go.kr/ 182)</li> </ul> <p>Obligation to notify<br>If the contents are added, deleted, or modified according to the government's policy or security technology change, it will be notified through the website at least seven days before the revision. <br>Enforcement date: November 4, 2019</p> </div>",
+        "AgreeTitle": "I agree to the collection and use of personal information (required)",
+        "FormTitle": "Enter personal information",
+        "Label": {
+            "CompanyName": "Company Name",
+            "Floor": "Floor",
+            "Name": "Name",
+            "Id": "ID",
+            "Password": "Password",
+            "VerifyPassword": "Verify Password",
+            "Email": "Email",
+            "ContactNo": "Contact No",
+            "Gender": "Gender",
+            "Male": "Male",
+            "Female": "Female",
+            "toolTipDescriptionPassword": "8~16 characters including capital and small english, number, special characters"
+        },
+        "Placeholder": {
+            "SelectcompanyName": "Please select your company Name",
+            "SelectcompanyFloor": "Please select your company’s Floor",
+            "Name": "Please enter your name",
+            "Id": "ex) centropoli1234",
+            "Password": "8~16 characters including capital and small english, number, special characters ",
+            "VerifyPassword": "Please re-enter the password",
+            "Email": "Please Enter Email",
+            "ContactNo": "ex) 01000000000"
+        },
+        "VerifyBtn": "Verify",
+        "CancelBtn": "Cancel",
+        "SignUpBtn": "Sign-up",
+        "WarnMsg": "This site can only be used by ID that have been approved by the manager of Tenant company to which you belong, and if approval is rejected, it cannot be used."
+    },
+    "FINDID": {
+        "FindIdTitle": "Find ID",
+        "FindIdSubTitle": "Find ID",
+        "Email": "Email",
+        "Placeholder": {
+            "EmailPlaceholder": "Please enter the Email you entered when signing up"
+        },
+        "FindIdBtn": "Find ID"
+    },
+    "FINDPASSWORD": {
+        "FindPasswordTitle": "Find Password",
+        "FindPasswordSubTitle": "Find Password",
+        "Email": "Email",
+        "Id": "ID",
+        "Placeholder": {
+            "IdPlaceholder": "Please enter your ID",
+            "EmailPlaceholder": "Please enter the Email you entered when signing up"
+        },
+        "FindPasswordBtn": "Find Password"
+    },
+    "MODAL": {
+        "errorTitle": "Server Error",
+        "errorMessage": "Unknown Server Error occurred.",
+        "CheckSurvey": "Go to survey",
+        "redirectSurvey": "Take the survey",
+        "Check": "Check",
+        "Confirm": "Confirm",
+        "BackToLogin": "Back to Login Screen",
+        "visitorTitle": "This Page is for Visitor",
+        "visitorDescription": "Please Log-Out",
+        "retailModalTitle": "Please make a reservation via call",
+        "retailModalSubTitle": "Please make a reservation via call. Thank you.",
+        "AccessDeniedTitle": "Access Denied",
+        "AccessDeniedDescription": "Please contact your tenant master",
+        "tempDescription": "Additional reservations are not available as waiting list is full.",
+        "dontShowAgain": "Don't Show Again"
+    },
+    "CONFIRMATIONMODAL": {
+        "deleteEmpTitle": "Delete Employee",
+        "deleteEmpDescription": "Would you like to delete this employee?",
+        "signUpConfirmTitle": "Are you sure you want to leave the page?",
+        "signUpConfirmDescription": "Changes may not be saved.",
+        "cancelInquiry": "Cancel Inquiry",
+        "cancelInquiryDescription": "Would you like to cancel your inquiry?",
+        "visitReservationTitle": "Visit Reservation",
+        "visitReservationDescription": "Would you like to apply for visit reservation?",
+        "visitUpdateDescription": "Would you like to update the visit reservation?",
+        "cancelBtn": "Cancel",
+        "confirmBtn": "Confirm",
+        "loginBtn": "Login",
+        "cancelReservationTitle": "Cancel Reservation",
+        "cancelReservationDescription": "Do you really want to cancel your reservation?",
+        "submitBtn": "Submit",
+        "RateUs": "Rate Us",
+        "RateUsDescription": "How satisfied you are with the answer given. Please provide rating?"
+    },
+    "VALIDATION": {
+        "ERROR": {
+            "id": "Please enter your ID.",
+            "idValid": "Only valid ID is allowed",
+            "password": "Please enter a password.",
+            "passwordValid": "Only valid password is allowed",
+            "isAgree": "Please consent to collect and use of personal information",
+            "isVerified": "Your ID is not verified",
+            "company_id": "Please select a Company",
+            "floor": "Please select a Floor",
+            "name": "Please enter your Name",
+            "confirm_password": "Please confirm the password",
+            "confirm_passwordNotMatch": "You have entered different password",
+            "email": "Please enter an Email",
+            "emailValid": "Only Valid Email is applicable",
+            "mobile": "Please enter your Contact Information",
+            "mobileValid": "Only Valid Contact Information is applicable",
+            "gender": "Please Select a Gender",
+            "ip_address": "IP Address is not Captured",
+            "application_date": "Please Select a Date",
+            "reservation_date": "Please Select a Date",
+            "floors": "Please Select a Floor",
+            "start_date": "Please Select a start date",
+            "start_time": "Please Select a start time",
+            "usage_hour": "Please Select a usage hour",
+            "description": "Please write a description",
+            "attendees": "Please enter the number of Attendees",
+            "type": "Please Select a type",
+            "title": "Plese enter a title",
+            "uploadImage": "Please select an image file",
+            "uploadImageLimit": "Please select an image file smaller than 2 MB",
+            "old_password": "Please enter Current Password",
+            "confirm_passwordMatch": "You have to entered different password",
+            "complaintDescription": "Please enter your complaint.",
+            "complaintDescriptionLength": "Please enter min. 1 and max. 500 characters",
+            "complaintTitle": "Please enter the subject.",
+            "complaintTitleLength": "Please enter input value of min. 1 and max. 150 characters.",
+            "leaseAreaLength": "Please enter input value of min. 1 and max. 100 characters.",
+            "sectors": "Please enter sector(Example)IT, service financial industry, public institution etc.",
+            "business_type": "Please Select an Occupancy Type",
+            "visitor_name": "Please enter correct visitor name",
+            "visited_person_name": "Please enter a visited person Name",
+            "building": "Please select a building",
+            "visitor_company_name": "Please enter a company name",
+            "dateVisit": "Please select correct date of visit",
+            "visitTime": "Please select correct time of visit",
+            "purposeVisit": "Please select purpose of visit",
+            "InvalidInput": "Invalid Input",
+            "InvalidInputDescription": "Please check entered information",
+            "end_time": "Please Select an end time",
+            "tnc": "Please agree Terms and Conditions",
+            "usageTime": "Please select Usage Time",
+            "seat": "Please Select correct seat number",
+            "selectedPackage": "Please select a meeting package",
+            "selectedConferenceRoom": "Please select a Conference room",
+            "purpose": "Please enter an Event Purpose",
+            "no_of_participants": "Please select number of Participants",
+            "payment_method": "Please select a Payment method",
+            "equipments": "Please select services and equipment",
+            "InValidPerson": "Please enter person in charge name",
+            "className": "Select a program",
+            "classID": "Select a program",
+            "CannotReserveTwiceInADay": "Canot reserved twice in a day.",
+            "isAlreadyReservedByYou": "Already reserved by you."
+        }
+    },
+    "TABS": {
+        "findId": "find id",
+        "findPassword": "find password",
+        "changePersonalInformation": "Change personal information",
+        "changePassword": "Change Password",
+        "pt": "PT",
+        "ptMobile": "Pt",
+        "golf": "GOLF",
+        "golfMobile": "Golf",
+        "gx": "GX",
+        "gxMobile": "Gx",
+        "executiveLounge": "Executive Lounge",
+        "executiveLoungeMobile": "Exec.",
+        "conferenceRoom": "Conference Room",
+        "conferenceRoomMobile": "Conf.",
+        "sleepingRoom": "Nap Room",
+        "sleepingRoomMobile": "Nap",
+        "refreshLounge": "Refresh Lounge",
+        "refreshLoungeMobile": "Refresh",
+        "centerInfo": "Center Info",
+        "centerInfoMobile": "Info",
+        "personalTrainer": "Personal Trainer",
+        "personalTrainerMobile": "PT",
+        "golfPro": "Golf Pro",
+        "golfProMobile": "Golf",
+        "gxProgram": "Gx Program",
+        "gxProgramMobile": "Gx",
+        "inconvenience": "Inconvenience",
+        "lightOut": "Light-Out",
+        "airConditioning": "Air-Conditioning",
+        "B2F": "B2F",
+        "1F": "1F",
+        "2F": "2F",
+        "ReserveGX": "GX Reservation",
+        "PaidPTReservation": "Paid PT Reservation",
+        "fitnessreservation": "fitness reservation",
+        "PaidLockerReservation": "Paid Locker Reservation"
+    },
+    "BREADCRUMB": {
+        "home": "Home",
+        "tenantService": "Tenant Service",
+        "facilityManagement": "Facility Management",
+        "staffManagement": "Staff Management",
+        "myPage": "My Page",
+        "editMemberInformation": "Edit Member Information",
+        "amenity": "Amenity",
+        "tenants": "Tenants",
+        "leaseInquiry": "Lease Inquiry",
+        "retailTenants": "Retail Tenants",
+        "visitor": "Visitor",
+        "Event": "event",
+        "visitorReservationApplication": "Visit Reservations Application",
+        "visitReservationInquiry": "Visit Reservation Inquiry",
+        "aboutUs": "About Us",
+        "gallery": "Gallery",
+        "location": "Location",
+        "parking": "Parking",
+        "tenantExclusiveAmenities": "Tenant Amenities",
+        "otherServices": "Other Services",
+        "community": "Community",
+        "notice": "Notice",
+        "customerServiceCenter": "Customer Service Center",
+        "amenityReservationHistory": "Amenity Reservation History",
+        "vocApplicationHistory": "VOC Application History",
+        "buildingOverview": "Building Overview"
+    },
+    "VOCHOME": {
+        "pageTilte": "TENANT SERVICE",
+        "title": "VOC",
+        "subTitle": "Customer Service Center",
+        "tabs": {
+            "customerComplaint": {
+                "title": "Customer Complaints",
+                "subTitle": "Inconveniences"
+            },
+            "requestLightOut": {
+                "title": "Request for Light Out",
+                "subTitle": "Lights out Application"
+            },
+            "requestHeatCool": {
+                "title": "Request for Heating and Cooling",
+                "subTitle": "Air conditioning & heating application"
+            }
+        }
+    },
+    "REQUESTLIGHTOUT": {
+        "pageTilte": "TENANT SERVICE",
+        "title": "Light out extension inquiry",
+        "subTitle": "Light out extension inquiry",
+        "formTitle": "Applicant Information",
+        "RequirdFormMsg": "Mark is a required input field.",
+        "ProgramInformation": "<ul><li>The office hours of the building are from 8 a.m. to 7 p.m. on business days.</li><li>Air conditioning and light out extension service provided outside of the prescribed business hours will be charged to the tenant as an additional management fee by applying the fee specified in the management regulations. Therefore, please check the cost with the tenant's general affairs and HR department before applying and apply.</li><li>Please apply for air conditioning/heating and light out extension on weekends and holidays by 3 p.m. on Friday.</li><li>Applications for air conditioning/heating and light out extension during the weekdays can be applied by 3 p.m. In case of applications submitted for the service on the same day, please call the facility team after submitting the application.</li><li>If you cancel the application after start time, fee for all applied time will be charged.</li><li>(EX) Application from 9:00 to 11:00 If canceled at 9:30 p.m., will be charged by 11:00 p.m </li></ul>",
+        "label": {
+            "name": "Name",
+            "tenantCompany": "Tenant Company",
+            "email": "Email",
+            "contactNo": "Contact No.",
+            "dateApplication": "Date of Application",
+            "applicationFloor": "Application Floor",
+            "lightStartTime": "Start Time",
+            "Usagehours": "End Time ",
+            "detail": "Detail"
+        },
+        "applybtn": "Apply",
+        "placeholder": {
+            "name": "Hong Gil Dong",
+            "SelectcompanyName": "CBRE",
+            "email": "Please enter an Email",
+            "contactNo": "Please enter correct Conatact information.",
+            "dateApplication": "YYYY.MM.DD",
+            "applicationFloor": "Please select Application Floor",
+            "lightStartTime": "Please select a Start Time",
+            "lightEndTime": "Please select an End Time",
+            "detail": "Please enter any other request."
+        }
+    },
+    "REQUESTHEATCOOL": {
+        "pageTilte": "TENANT SERVICE",
+        "title": "Air conditioning extension Inquiry",
+        "subTitle": "Air conditioning extension Inquiry",
+        "formTitle": "Applicant Information",
+        "RequirdFormMsg": "Mark is a required input field.",
+        "ProgramInformation": "<ul><li>The office hours of the building are from 8 a.m. to 7 p.m. on business days.</li><li>Air conditioning and light out extension service provided outside of the prescribed business hours will be charged to the tenant as an additional management fee by applying the fee specified in the management regulations. Therefore, please check the cost with the tenant's general affairs and HR department before applying and apply.</li><li>Please apply for air conditioning/heating and light out extension on weekends and holidays by 3 p.m. on Friday.</li><li>Applications for air conditioning/heating and light out extension during the weekdays can be applied by 3 p.m. In case of applications submitted for the service on the same day, please call the facility team after submitting the application.</li><li>If you cancel the application after start time, fee for all applied time will be charged.</li><li>(EX) Application from 9:00 to 11:00 If canceled at 9:30 p.m., will be charged by 11:00 p.m </li></ul>",
+        "label": {
+            "name": "Name",
+            "tenantCompany": "Tenant Company",
+            "email": "Email",
+            "contactNo": "Contact No.",
+            "dateApplication": "Date of Application",
+            "applicationFloor": "Application Floor",
+            "airCoolHeatSelection": "Air Conditioning / Heating Selection",
+            "uptime": "Start Time",
+            "usageTime": "End Time ",
+            "request": "Request"
+        },
+        "applybtn": "Apply",
+        "placeholder": {
+            "name": "Hong Gil Dong",
+            "SelectcompanyName": "CBRE",
+            "email": "Please enter an Email",
+            "contactNo": "Please enter correct Conatact information.",
+            "dateApplication": "YYYY.MM.DD",
+            "applicationFloor": "Please select Application Floor",
+            "airCoolHeatSelection": "Please select type of service",
+            "uptime": "Please select a Start Time",
+            "usageTime": "Please select End Time",
+            "request": "Please enter any other request."
+        }
+    },
+    "CUSTOMERCOMPLAINT": {
+        "pageTilte": "TENANT SERVICE",
+        "title": "Inconvenience",
+        "subTitle": "Inconveniences",
+        "formTitle": "Applicant Information",
+        "RequirdFormMsg": "Mark is a required input field.",
+        "label": {
+            "name": "Name",
+            "tenantCompany": "Tenant Company",
+            "email": "Email",
+            "contactNo": "Contact No.",
+            "Floor": "Floor",
+            "typeComplaint": "Type of Complaint",
+            "title": "Title",
+            "detail": "Detail",
+            "attachment": "Attachment",
+            "attachDescription": "Please upload images with dimensions of 670x670 pixels or less, and a file size of 1MB or less.",
+            "fileUpload": "File Upload"
+        },
+        "categories": {
+            "ventilation": "Ventilation /air conditioning",
+            "lighting": "Lighting / Heating appliance",
+            "beautification": "Beautification: (Cleaning public sector, garbage, etc.)",
+            "architecture": "Architecture: (facilities, etc.)",
+            "sanitation": "Sanitation: (Toilet, etc.)",
+            "ev": "E/V: (elevators, escalators, etc.)",
+            "security": "Security Management: (Others)"
+        },
+        "applybtn": "Apply",
+        "placeholder": {
+            "name": "Hong Gil Dong",
+            "SelectcompanyName": "CBRE",
+            "SelectcompanyFloor": "Please select your company’s Floor",
+            "email": "Please enter an Email",
+            "contactNo": "Please enter correct Contact information.",
+            "typeComplaint": "Select type of Complaint",
+            "title": "Please enter a title",
+            "detail": "Please enter your complaint."
+        }
+    },
+    "MYPAGE": {
+        "title": "My Page",
+        "subTitle": "My Page",
+        "greet": "Good to See You.",
+        "editMember": "Edit member",
+        "sir": "sir",
+        "companyName": "Company Name",
+        "employees": "Employees",
+        "manage": "Manage",
+        "nop": "number of people",
+        "freeParking": "Free parking vehicle registration",
+        "wellnessReservationHistory": "Wellness Reservation History",
+        "amenityReservationHistory": "Amenity Reservation History",
+        "voCapplicationDetails": "VOC application details",
+        "paidSleepingRoomVoucher": "Paid Nap Room Pass",
+        "textPaid": " uses",
+        "btnPaidSleepingRoomReservation": "Paid Nap room reservation",
+        "EMPLOYEEMANAGEMENT": {
+            "title": "Staff Management",
+            "tableTitle": "Registered Employee List",
+            "total": "Total",
+            "people": "People",
+            "addMemberBtn": "Add Member",
+            "tableHeader": {
+                "no": "NO.",
+                "name": "Name",
+                "id": "ID",
+                "contact": "Contact",
+                "email": "Email",
+                "status": "Status",
+                "registeredDate": "Registered Date"
+            },
+            "EMPLOYEEDETAIL": {
+                "title": "Staff management",
+                "formTitle": "Employee Details",
+                "labels": {
+                    "name": "Name",
+                    "id": "ID",
+                    "email": "Email",
+                    "contactNo": "Contact No",
+                    "companyName": "Tenant Company",
+                    "registeredDate": "Registration date",
+                    "accountStatus": "Account Status",
+                    "accountType": "Account Type"
+                },
+                "beforeBtn": "Before",
+                "saveBtn": "Save",
+                "deleteBtn": "Delete"
+            },
+            "ADDEMPLOYEE": {
+                "pageTitle": "Staff management",
+                "formTitle": "Enter Employee Details",
+                "RequirdFormMsg": "Mark is a required input field.",
+                "Label": {
+                    "CompanyName": "Company Name",
+                    "Floor": "Floor",
+                    "Name": "Name",
+                    "Id": "ID",
+                    "Password": "Password",
+                    "VerifyPassword": "Verify Password",
+                    "Email": "Email",
+                    "ContactNo": "Contact No",
+                    "Gender": "Gender",
+                    "Male": "Male",
+                    "Female": "Female"
+                },
+                "Placeholder": {
+                    "SelectcompanyName": "Please select your company Name",
+                    "SelectcompanyFloor": "Please select your company’s Floor",
+                    "Name": "Please enter your name",
+                    "Id": "ex) centropoli1234",
+                    "Password": "8~16 characters including capital and small english, number, special characters ",
+                    "VerifyPassword": "Please re-enter your password",
+                    "Email": "Please Enter Email",
+                    "ContactNo": "ex) 01000000000"
+                },
+                "verifyBtn": "Verify",
+                "beforeBtn": "Before",
+                "saveBtn": "Save"
+            }
+        },
+        "EDITINFO": {
+            "title": "Edit Member Information",
+            "CHANGEPERSONALINFORMATION": {
+                "changePersonalInformation": "Change Personal Information",
+                "labels": {
+                    "name": "Name",
+                    "id": "ID",
+                    "tenantCompany": "Tenant Company",
+                    "gender": "Gender",
+                    "contactNo": "Contact No",
+                    "email": "Email"
+                },
+                "placeholder": {
+                    "name": "Hong Gil Dong",
+                    "id": "test1",
+                    "tenantCompany": "CBRE",
+                    "gender": "Gender",
+                    "contactNo": "010-0000-0000",
+                    "email": "Please enter an Email"
+                },
+                "saveBtn": "Save"
+            },
+            "CHANGEPASSWORD": {
+                "changePassword": "Change Password",
+                "labels": {
+                    "emailID": "Email ID",
+                    "currentPassword": "Current Password",
+                    "newPassword": "New password",
+                    "newPasswordConfirmation": "New password confirmation"
+                },
+                "placeholder": {
+                    "emailID": "Please enter Email",
+                    "currentPassword": "Please enter your current password.",
+                    "newPassword": "More than 8 characters and less than 16 characters including English/number/special characters",
+                    "newPasswordConfirmation": "Please enter your new password one more time."
+                },
+                "saveBtn": "Save"
+            }
+        },
+        "AMENITYRESERVATIONHISTORY": {
+            "title": "Amenity Reservation History",
+            "total": "Total",
+            "items": "Items",
+            "EXECUTIVELOUNGE": {
+                "title": "Reservation Details",
+                "tableHeader": {
+                    "no": "NO.",
+                    "name": "Name",
+                    "email": "Email",
+                    "contact": "Contact No.",
+                    "dateOfUse": "Date of Use",
+                    "usageHours": "Usage Hours",
+                    "status": "Status",
+                    "requestDate": "Request Date",
+                    "upload": "Upload"
+                },
+                "labels": {
+                    "name": "Name",
+                    "tenantCompany": "Tenant Company",
+                    "email": "Email",
+                    "contact": "Contact No",
+                    "dateOfUse": "Date of Use",
+                    "usageTime": "Usage Time",
+                    "startTime": "Start Time",
+                    "endTime": "End Time",
+                    "status": "Status",
+                    "equipments": "Services and Additional Equipment",
+                    "NumberParticipants": "Number of Participants",
+                    "paymentMethod": "Payment Method"
+                },
+                "cancelled": "Cancelled",
+                "cancel": "Cancel",
+                "toListBtn": "To List",
+                "edit": "Edit"
+            },
+            "CONFERENCE": {
+                "title": "Reservation Details",
+                "tableHeader": {
+                    "no": "NO.",
+                    "name": "Name",
+                    "email": "Email",
+                    "contact": "Contact No.",
+                    "dateOfUse": "Date of Use",
+                    "status": "Status",
+                    "requestDate": "Request Date",
+                    "upload": "Upload"
+                },
+                "labels": {
+                    "name": "Name",
+                    "tenantCompany": "Tenant Company",
+                    "email": "Email",
+                    "contact": "Contact No",
+                    "dateOfUse": "Date of Use",
+                    "usageTime": "Usage Time",
+                    "detail": "Detail",
+                    "status": "Status",
+                    "meetingPackage": "Meeting Package",
+                    "NoPackage": "No Package",
+                    "conferenceRoom": "Conference Room",
+                    "equipments": "Services and Additional Equipment"
+                },
+                "cancelled": "Cancelled",
+                "cancel": "Cancel",
+                "toListBtn": "To List",
+                "edit": "Edit"
+            },
+            "FITNESSRESERVATION": {
+                "tableHeader": {
+                    "no": "NO.",
+                    "category": "Category",
+                    "dateOfUse": "Date of Use",
+                    "status": "Status",
+                    "requestDate": "Request Date"
+                },
+                "GXPROGRAM": {
+                    "gxTitle": "GX Program Detail",
+                    "gxlabels": {
+                        "programName": "Program Name",
+                        "dayWeek": "Day of the week",
+                        "usageAmount": "Usage Amount",
+                        "dateOfUse": "Date of Use",
+                        "timeInformation": "Time Information",
+                        "applicationPeriod": "Application Period",
+                        "applicationPeople": "Application / Number of People",
+                        "instructor": "Instructor",
+                        "Noinstructor": "No Instructor"
+                    },
+                    "reservationTitle": "Reservation Details",
+                    "reslabels": {
+                        "name": "Name",
+                        "tenantCompany": "Tenant Company",
+                        "email": "Email",
+                        "contact": "Contact No",
+                        "status": "Status"
+                    }
+                },
+                "PAIDPT": {
+                    "title": "Reservation Details",
+                    "catgoryTitle": "Paid PT",
+                    "labels": {
+                        "name": "Name",
+                        "tenantCompany": "Tenant Company",
+                        "email": "Email",
+                        "contact": "Contact No",
+                        "dateOfUse": "Date of Use",
+                        "usageTime": "Usage Time",
+                        "status": "Status",
+                        "Numberofuses": "Number of uses"
+                    }
+                },
+                "FITNESS": {
+                    "title": "Reservation Details",
+                    "catgoryTitle": "Fitness",
+                    "labels": {
+                        "name": "Name",
+                        "tenantCompany": "Tenant Company",
+                        "email": "Email",
+                        "contact": "Contact No",
+                        "seat": "Seat",
+                        "dateOfUse": "Date of Use",
+                        "usageTime": "Usage Time",
+                        "totalUsageTime": "Total Usage Time",
+                        "status": "Status"
+                    }
+                },
+                "LOCKER": {
+                    "title": "Reservation Details",
+                    "catgoryTitle": "Paid Locker",
+                    "labels": {
+                        "name": "Name",
+                        "tenantCompany": "Tenant Company",
+                        "email": "Email",
+                        "contact": "Contact No",
+                        "dateOfUse": "Date of Use",
+                        "status": "Status"
+                    }
+                },
+                "cancelled": "Cancelled",
+                "cancel": "Cancel",
+                "toListBtn": "To List",
+                "edit": "Edit"
+            },
+            "REFRESH": {
+                "title": "Reservation Details",
+                "tableHeader": {
+                    "no": "NO.",
+                    "seat": "Seat No.",
+                    "dateOfUse": "Date of Use",
+                    "usageTime": "Usage Time",
+                    "totalUsageTime": "Total Usage Time",
+                    "status": "Status",
+                    "requestDate": "Request Date"
+                },
+                "labels": {
+                    "name": "Name",
+                    "tenantCompany": "Tenant Company",
+                    "email": "Email",
+                    "contact": "Contact No",
+                    "seat": "Seat",
+                    "dateOfUse": "Date of Use",
+                    "usageTime": "Usage Time",
+                    "totalUsageTime": "Total Usage Time",
+                    "requestDate": "Request Date",
+                    "status": "Status"
+                },
+                "cancelled": "Cancelled",
+                "cancel": "Cancel",
+                "toListBtn": "To List"
+            }
+        },
+        "MEMBERSHIP": {
+            "sleepingRoomChargedTicket": "Unused Pass",
+            "expirationDate": "Period of use",
+            "session": "Session",
+            "wellnessMembershipPause": "Temporary Suspension & Transfer",
+            "wellnessMembershipQuit": "Withdrawal"
+        }
+    },
+    "HEADER": {
+        "myPage": "My Page",
+        "logOut": "Log-Out",
+        "logIn": "Login",
+        "aboutUs": {
+            "title": "ABOUT US",
+            "options": {
+                "buildingOutline": "Building Overview",
+                "Gallery": "Gallery",
+                "WayCome": "Location",
+                "ParkingInformation": "Parking Information",
+                "TenantExclusiveAmenities": "Tenant Amenities",
+                "OtherServices": "Other services"
+            }
+        },
+        "Tenants": {
+            "title": "Tenants",
+            "options": {
+                "LeaseInquiry": "Lease Inquiry",
+                "RetailTenants": "Retail Mall"
+            }
+        },
+        "VISITOR": {
+            "title": "VISITOR",
+            "options": {
+                "VisitorReservationApplication": "Visitor Reservation",
+                "VisitorGroupReservationApplication": "Visitor Group Reservation",
+                "VisitorReservationRequestQuery": "Visit Reservation Inquiry"
+            }
+        },
+        "TENANTSERVICE": {
+            "title": "TENANT SERVICE",
+            "options": {
+                "Amenity": "Amenity",
+                "VOC": "VOC",
+                "Event": "Event"
+            }
+        },
+        "community": {
+            "title": "community",
+            "options": {
+                "Announcement": "Announcement",
+                "CustomerServiceCenter": "Contact Us",
+                "Community": "Community",
+                "Advertisement": "Advertisement"
+            }
+        }
+    },
+    "PRIVACYPOLICY": {
+        "content": "<div class='terms-of-use cmn-main-gap'><div class='container'>            <div class='cmn-hdr mb-60  text-center' id='termofuse'>                <h2 class='mb-0'>TERMS OF USE</h2>            </div>            <h4 class='terms-hdr'>Article 1 [Purpose)            </h4>            <p class='mb-24'>These terms and conditions govern the rights, obligations and responsibilities of Centropolis and its users in using the services (hereinafter referred to as 'services') provided by the website <a href='http://centropolis.co.kr' target='_blank'>'http://centropolis.co.kr'</a> operated by Centropolis Building (hereinafter referred to as 'Centropolis'). It is intended to stipulate matters, etc.            </p>            <h4 class='terms-hdr'>Article 2 (Effect of Terms)</h4>            <ul class='mb-24 privacy-listing'>                <li>These terms and conditions become effective when posted on the service screen or notified to users in other ways.</li>                <li>Centropolis may revise these Terms and Conditions from time to time, and the revised contents take effect by notifying them in the same way as in Paragraph 1.</li>                <li>In principle, the modified terms and conditions (hereinafter “modified terms and conditions”) according to the provisions of this article are effective from the effective date.</li>                <li>The notification method in this Article applies mutatis mutandis to notifications or notifications stipulated in each article of these Terms and Conditions, unless otherwise stipulated in these Terms and Conditions.</li>            </ul>            <h4 class='terms-hdr'>Article 3 (Rules other than Terms and Conditions)            </h4>            <p class='mb-24'>                Matters not stipulated in these terms and conditions may be applied according to the relevant laws and regulations if they are stipulated.            </p>            <h4 class='terms-hdr'>Article 4 (Definition of terms)            </h4>            <p>The definitions of terms used in these terms and conditions are as follows.</p>            <ul class='mb-24 privacy-listing'>                <li>User: A person who uses services provided by Centropolis</li>                <li>Administrator: A person selected by Centropolis for overall management and smooth operation of the service</li>                <li>Personal information: Information about a living individual that can identify a specific individual</li>            </ul>            <h4 class='terms-hdr'>Article 5 (Provision and change of service)            </h4>            <ul class='privacy-listing-circle list-0 mb-24'>                <li>Business information provision service                </li>                <li>Other services determined by Centropolis</li>            </ul>            <h4 class='terms-hdr'>Article 6 (Notification to Users)            </h4>            <ul class='mb-24 privacy-listing'>                <li>Centropolis may use the e-mail address and contact information provided by the user at the time of application when notifying a specific user.</li>                <li>Centropolis can replace individual notices by posting them on the website in advance when notifying unspecified users.</li>                <li>Centropolis is not responsible for problems caused by users incorrectly entering the contact information for receiving individual notifications.</li>            </ul>            <h4 class='terms-hdr'>Article 7 (User's personal information protection)            </h4>            <p class='mb-24'>Centropolis strives to protect users' personal information as stipulated in the relevant laws and the personal information processing policy stipulated by Centropolis.            </p>            <h4 class='terms-hdr'>Article 8 (Obligations of Centropolis)            </h4>            <ul class='mb-24 privacy-listing'>                <li>Centropolis cannot disclose or distribute the user's personal information acquired in connection with service provision to others without prior consent from the user. However, cases falling under 1 of each of the following subparagraphs are exceptions.                    <ul class='privacy-listing-circle list-0'>                        <li>In case there is a request from a government agency in accordance with the provisions of laws such as the Framework Act on Telecommunications</li>                        <li> When there is an investigative purpose for a crime or there is a request from the Information Communication Ethics Committee</li>                        <li>If there is a request in accordance with the procedures set forth in other relevant laws and regulations</li>                    </ul>                </li>            </ul>            <h4 class='terms-hdr'>Article 9 (Obligations of users regarding overall service)            </h4>            <ul class='mb-24 privacy-listing'>                <li>Users must not engage in any of the following acts when using the service.                    <ul class='privacy-listing-circle list-0 mt-30'>                        <li>Illegal use of other users' personal information</li>                        <li>An act of copying information obtained from the service for purposes other than user use without prior consent from Centropolis, using it for change, publication, broadcasting, etc., or providing it to others</li>                        <li>An act of violating other rights, such as the copyright of Centropolis and the copyright of others</li>                        <li>An act of posting, disclosing, or distributing to others information, sentences, figures, etc. that violate Centropolis' policies, public order and morals</li>                        <li>An act that is objectively judged to be related to a crime</li>                        <li>An act of defaming or giving disadvantage to others</li>                        <li>Acts that violate other related laws and these terms and conditions</li>                    </ul>                </li>                <li>Users must comply with matters notified by Centropolis, such as related laws, matters stipulated in these terms and conditions, and service use guidelines and precautions.</li>                <li>Users cannot conduct sales activities using the service without prior consent from Centropolis, and Centropolis does not take any responsibility for the results of such sales activities.</li>            </ul>            <h4 class='terms-hdr'>Article 10 (User's Posts)            </h4>            <p>Centropolis is not responsible for the contents posted, published, e-mailed or otherwise transmitted by users through this service, and may be deleted without prior notice if it is judged to fall under any of the following subparagraphs.            </p>            <ul class='mb-24 privacy-listing'>                <li>In the case of content that slanders other users or others, invades privacy, or damages reputation through slander</li>                <li>If there is a concern that the stable operation of the service is hindered or reduced</li>                <li>If the content is recognized as related to criminal activity</li>                <li>In the case of content that infringes Centropolis' intellectual property rights, other people's intellectual property rights, and other rights</li>                <li>In case of exceeding the posting period stipulated by Centropolis</li>                <li>If it is judged to be in violation of other related laws</li>            </ul>            <h4 class='terms-hdr'>Article 11 (Rights and Responsibilities for Posts)            </h4>            <ul class='mb-24 privacy-listing'>                <li>Copyright and other intellectual property rights for works created by Centropolis belong to Centropolis.</li>                <li>Among the information obtained by using the service of Centropolis, the user may use the information for which intellectual property rights are attributed to Centropolis for commercial purposes or to third parties by copying, transmitting, publishing, distributing, broadcasting or other methods without prior consent from Centropolis. shouldn't make it happen.</li>                <li>Centropolis notifies the user when using the copyright belonging to the user according to the agreement.</li>                <li>If there is a reasonable reason to believe that a copyrighted work posted by a user violates the rights of Centropolis or a third party or is contrary to public order and morals, Centropolis may delete it at its discretion and notify the user.</li>                <li>In principle, the rights and responsibilities for postings belong to the publisher. However, copyrights and portrait rights for ideas, manuscripts, photos, etc. of users submitted through the service belong to Centropolis.</li>            </ul>            <h4 class='terms-hdr'>Article 12 (Service Hours)            </h4>            <ul class='mb-24 privacy-listing'>                <li>The service is available 24 hours a day, 7 days a week, unless there is a business or technical failure of Centropolis or other special reasons. However, if Centropolis is necessary, such as facility inspection, or if there is a problem with service use due to force majeure, such as facility failure or congestion of service use, all or part of service use may be exceptionally restricted.</li>                <li>Centropolis can divide the service into a certain range and separately set the available time for each range.</li>            </ul>            <h4 class='terms-hdr'>Article 13 (Restrictions on Use)            </h4>            <p>Centropolis may suspend the use of the service without prior notice if the user commits an act that falls under any of the following subparagraphs.            </p>            <ul class='mb-24 privacy-listing'>                <li>In case of stealing other people's personal information</li>                <li>In case of intentional obstruction of service operation</li>                <li>In case of intentional dissemination of content that is detrimental to public order and morals</li>                <li>In the case of using the service for the purpose of harming the public interest or with malicious intent</li>                <li>In the event of damaging the reputation of others or giving disadvantages</li>                <li>In case of violation of other terms of use set by Centropolis, such as these terms and conditions, or related laws</li>            </ul>            <h4 class='terms-hdr'>Article 14 (Disclaimer)            </h4>            <ul class='mb-24 privacy-listing'>                <li>Centropolis is exempted from responsibility for providing services when normal services cannot be provided due to national emergencies, power outages, failures of service facilities, excessive use of services, or other reasons.</li>                <li>Centropolis is not responsible for the reliability and accuracy of information and materials posted by users on the website.</li>                <li>Centropolis is not responsible for any damages incurred by users using the data provided by the service without checking it.</li>            </ul>            <h4 class='terms-hdr'>Article 15 (Competent Court)            </h4>            <p class='mb-24'>If a lawsuit is filed for a dispute arising out of the use of the service, the court of the place where the plaintiff is located shall be the competent court.            </p>            <div class='border mt-60'></div>            <div class='cmn-hdr mb-60 text-center' id='privacypolicy'>                <h2 class='mb-0'>PRIVACY POLICY</h2>            </div>            <p class='mb-24'>Centropolis Building (hereinafter referred to as “Centropolis”) complies with the 「Personal Information Protection Act」 and 「Act on Promotion of Information and Communications Network Utilization and Information Protection」, etc., protects users’ personal information and rights and interests, and smoothly resolves users’ complaints related to personal information. We have the following processing policy in place to handle it in an efficient manner. This policy may be changed according to the revision of the law or the operation policy of the recall.            </p>            <h4 class='terms-hdr'>1. Items of personal information collected            </h4>            <ul class='privacy-listing-right-circle mb-30'>                <li>Collection items                    <p class='mb-24 mt-8'>This service can be freely accessed without a separate membership registration process. However, some personal information is collected only when making rental inquiries.</p>                    <p class='mb-24'>The personal information Centropolis collects is as follows:</p>                    <div class='pr-table mb-24'>                        <table>                            <tr>                                <td class='text-center w-4'>Required</td>                                <td class='text-center'>Full name, email, contact information                                </td>                            </tr>                        </table>                    </div>                </li>                <li> Collection method                    <p class='mb-24 mt-8'>                        Centropolis collects personal information through voluntary provision during the user's service use process.                    </p>                </li>            </ul>            <h4 class='terms-hdr'>                2. Sharing and provision of collected personal information            </h4>            <p class='mb-24'>In principle, Centropolis does not provide users' personal information to the outside world. However, exceptions are made in accordance with the provisions of the law or when there is a request from an investigative agency in accordance with the procedures and methods set forth in the law for investigation purposes.            </p>            <h4 class='terms-hdr'>                3. Consignment of personal information handling            </h4>            <p class='mb-24'>Centropolis provides and entrusts the following tasks in relation to the processing of personal information, and stipulates necessary matters so that personal information can be safely managed during provision and consignment contracts in accordance with relevant laws and regulations. If there are any changes in the subject of consignment and the contents of entrusted business in the future, it will be notified on the website.            </p>            <div class='pr-table mb-24'>                <table>                    <tr>                        <th class='w-4 mw-50 m-text-left'>Consignment Company</th>                        <th class='m-text-left'>Contents of Entrusted Business</th>                    </tr>                    <tr>                        <td class='w-4 mw-50'>design with                        </td>                        <td>System development and operation for service provision, system monitoring</td>                    </tr>                </table>            </div>            <h4 class='terms-hdr'>                4. Retention and use period of collected personal information            </h4>            <p class='mb-30'>Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved.</p>            <p class='mb-30'>However, the following information is retained for the specified period for the following reasons.</p>            <ul class='privacy-listing-right-circle mb-24'>                <li>Reasons for information retention according to relevant laws and regulations                    <ul class='privacy-listing-dashed'>                        <li>Website visit history</li>                        <li>Reason for retention: Protection of Communications Secrets Act</li>                        <li>Retention period: 3 months</li>                    </ul>                </li>                <li> Reasons for information retention according to Centropolis internal policy                    <ul class='privacy-listing-dashed'>                        <li> Personal information of the user who inquired about the rental car</li>                        <li> Reason for retention: Identification, provision of customized services, and securement of smooth communication channels</li>                        <li> Retention period: Until consent is withdrawn</li>                    </ul>                </li>            </ul>            <h4 class='terms-hdr'>                5. Destruction procedure and method of personal information            </h4>            <p class='mb-30'>In principle, Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved.            </p>            <ul class='privacy-listing-right-circle mb-24'>                <li>                    Destruction procedure                    <p>This personal information will not be used for any purpose other than being retained unless consent has been obtained from the law or member.)</p>                </li>                <li>                    Destruction method                    <p>Personal information printed on paper is destroyed by shredding or incineration, personal information stored in electronic file format is permanently deleted using technical methods so that it cannot be restored, and personal information stored on storage media such as HDD and USB memory A method of physically completely shredding the storage medium is used.</p>                </li>            </ul>            <h4 class='terms-hdr'>                6. Matters concerning the installation, operation and refusal of automatic personal information collection devices            </h4>            <p class='mb-30'>Centropolis may store cookies in the user's browser files. A cookie is a small computer file that the server uses to analyze the Internet usage habits of users. Cookies cannot collect personal information, but can only collect information about users' Internet usage habits. The information collected in this way cannot be used to identify users, nor can users be contacted. If you want to prohibit the use of cookies, you can disable the function in the user's browser, but some functions of the provided service may not work.            </p>            <ul class='privacy-listing-right-circle mb-24'>                <li>Encryption of personal information                    <p>                        Members' personal information is encrypted and stored and managed. In addition, important data is protected through separate security functions such as encrypting and using it during storage and transmission.                    </p>                </li>                <li>Minimization of staff handling personal information                    <p>                        Employees handling personal information are limited to the person in charge, and a separate password is assigned for this purpose, which is regularly updated, and compliance with the personal information processing policy, such as acquiring new security technologies and conducting regular training on personal information protection obligations. We are implementing administrative measures for                    </p>                </li>            </ul>            <h4 class='terms-hdr'>                7. Person in charge of personal information protection or department in charge of personal information            </h4>            <p class='mb-30'>In order to protect users' personal information and handle complaints related to personal information, Centropolis appoints the relevant department and personal information manager as follows.            </p>            <p class='mb-30'>Personal information protection manager: Yongho Choi, Manager of Centropolis Operation Team</p>            <p class='mb-30'>Person in charge of personal information management: Employee Lee Yong-seong, Centropolis Operation Team</p>            <p class='mb-30'>Email : <a href='mailto:{email}' target='_blank'>{email}</a></p>            <p class='mb-30'>You can report all complaints related to personal information protection that occur while using Centropolis' services to the person in charge of personal information protection or the department in charge.</p>            <p class='mb-30'>Centropolis will provide prompt and sufficient answers to users' reports.</p>            <p class='mb-30'>If you need to report or consult about other personal information infringement, please contact the organizations below.</p>            <ul class='privacy-listing-dashed mb-24'>                <li>Personal Information Infringement Reporting Center (privacy.kisa.or.kr/ 118 without an area code)</li>                <li>                    Cyber ​​Investigation Division, Scientific Investigation Department, Supreme Prosecutor’s Office (cybercid.spo.go.kr/ 1301 without area code)</li>                <li>National Police Agency Cyber ​​Security Bureau (cyberbureau.police.go.kr/ 182 without area code)</li>            </ul>            <h4 class='terms-hdr'>                8. Duty of notice            </h4>            <p>If there is any addition, deletion or modification of the contents due to changes in government policy or security technology, it will be notified through the website at least 7 days before the revision.            </p>            <div class='border mt-60'></div>            <div class='cmn-hdr mb-60 text-center' id='prohibition'>                <h2 class='mb-0'>PROHIBITION OF UNAUTHORIZED E-MAIL COLLECTION</h2>            </div>            <p class='mb-24'>Centropolis                rejects unauthorized collection of e-mails that have not been officially permitted.            </p>            <p>                We refuse unauthorized collection of e-mail addresses posted on this website using e-mail collection programs or other technical devices,                and violations will be punished under the Information and Communications Network Act</p>        </div>    </div>"
+    },
+    "LEASEINQUIRY": {
+        "pageTitle": "Lease Inquiry",
+        "pageSubTitle": "Lease Inquiry",
+        "pageTitleDescription": "If you fill out an inquiry about renting Centropolis, we will respond by email or phone after checked by the manager.",
+        "consentTitle": "Consent to collection and use of personal information",
+        "consentSubTitle": "If you do not agree to the collection and use of personal information, it will not be accepted.",
+        "consentDescription": "<p>■ Purpose of collection and use of personal information</p> <p> The Centropolis Building ('Centropolis') complies with the Personal Information Protection Act and the Information and Communication Network Utilization Promotion and Information Protection Act, and has the following policies to protect users' personal information, rights and interests, and handle users' grievances related to personal information. This policy is subject to change according to the policy of revision or recall of laws. </p> <ul> <li> Items of personal information to be collected <ul> <li> Collection items <p>This service is freely accessible without a separate membership process. However, some personal information is collected only in case of lease inquiries.</p> <p>The personal information collected by Centropolis is as follows.</p> <p>Required Items Name, Email, Contact</p> </li> <li> Collection method <p>Centropolis collects personal information through voluntary provision during the user's service use process. </p> </li> </ul> </li> <li> Sharing and provision of collected personal information<br> In principle, Centropolis does not provide users' personal information to the outside world. However, exceptions are made when there is a request from an investigative agency in accordance with the provisions of the law or in accordance with the procedures and methods prescribed by the law for the purpose of investigation.</li> <li> Consignment of personal information handling<br>Centropolis provides and entrusts the following tasks in relation to the processing of personal information, and stipulates necessary matters for the safe management of personal information when providing and entrusting contracts in accordance with relevant laws. We will notify you on the website if there is any change in the entrusted person and the contents of the entrusted work in the future. <br>Development and operation of the system to provide design with services, and system monitoring of the affairs entrusted to the entrusted company</li> <li> Retention and use period of collected personal information<br>Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved. <br>However, the following information shall be preserved for the period specified for the following reasons. <ul> <li> Reasons for holding information under relevant laws and regulations <ul> <li>Web Site Visit History</li> <li>Reason for preservation: Communication Secret Protection Act</li> <li>Preservation period: 3 months</li> </ul> </li> <li> Reason for holding information according to Centropolis internal policy <ul> <li>Personal information of the user of the lease inquiry</li> <li>Reason for preservation: Identify yourself, provide customized services, and ensure smooth communication channels</li> <li>Preservation period: Until consent is withdrawn</li> </ul> </li> </ul> </li> <li> Procedures and methods for destroying personal information<br>In principle, Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved. <ul> <li> Revocation procedure <br>This personal information shall not be used for any purpose other than to be retained unless consent is obtained from the law or members.)</li> <li> How to destroy it<br> The destruction method is to destroy personal information printed on paper through a shredder or incineration, permanently delete personal information stored in an electronic file form so that it cannot be restored, and physically and completely shred the storage medium.</li> </ul> </li> <li> Matters concerning the installation, operation, and rejection of an automatic personal information collection device<br> Centropolis can save cookies to the user's browser files. A cookie is a small computer file that the server uses to analyze users' Internet usage habits. Cookies cannot collect personal information, but they can only collect information about users' Internet habits. The information collected in this way cannot identify the user or contact the user. If you wish to prohibit the use of cookies, you may not be able to use them in your browser, but some of the features of the services provided may not work. <ul> <li> encryption of personal information <br> Members' personal information is encrypted and stored and managed. In addition, sensitive data is protected with separate security features, such as encryption when storing and sending.</li> <li> Minimize personal information handling staff<br> Personal information handling staff are limited to the person in charge, and they are regularly updated with a separate password, and management measures are implemented to comply with the privacy policy, such as acquiring new security technologies and providing regular training on privacy obligations. </li> </ul> </li> <li> Personal information protection manager or department in charge of personal information Centropolis designates related departments and personal information protection managers as follows to protect users' personal information and handle complaints related to personal information.<br> <p> Personal information protection manager: Manager of the Centropolis operation team </p> <p> Person in charge of personal information management: Centropolis operation team</p> <p> Email: <a href='mailto:helpdesk@centropolis.seoul.kr' target='_blank'>helpdesk@centropolis.seoul.kr</a></p> <p> You can report any personal information protection complaints arising from using Centropolis' service to the person in charge of personal information protection or the department in charge. </p> <p> Centropolis will respond promptly to users' reports.</p> <p>If you need to report or consult other personal information infringement, please contact the institution below.</p> <ul> <li>Personal Information Infringement Reporting Center (privacy.kisa.or.kr/ 118) </li> <li>Cyber Investigation Division of the Scientific Investigation Department of the Supreme Prosecutors' Office (cybercid.spo.go.kr/ 1301 without a national number)</li> <li>Cyber Security Bureau of the National Police Agency (cyberbureau.police.go.kr/ 182)</li> </ul> </li> <li>Obligation to notify<br>If the contents are added, deleted, or modified according to the government's policy or security technology change, it will be notified through the website at least seven days before the revision. <br>Enforcement date: November 4, 2019</li> </ul>",
+        "checkBoxText": "I agree to the collection and use of personal information (required)",
+        "formTitle": "Inquiry information",
+        "requiredText": "Mark is a required input field.",
+        "labels": {
+            "writer": "Name",
+            "email": "Email",
+            "contact": "Contact",
+            "occupancyType": "Occupancy Type",
+            "desiredTime": "Desired time to move in",
+            "rentalArea": "Rental Area",
+            "sectors": "Sectors",
+            "title": "Title",
+            "detail": "Detail"
+        },
+        "placeholder": {
+            "writer": "Please enter the author's name.",
+            "email": "Please enter an Email address.",
+            "contact": "Please enter correct contact information.",
+            "occupancyType": "Please select occupancy type",
+            "desiredTime": "YYYY.MM.DD",
+            "rentalArea": "Please enter the rental area.",
+            "sectors": "Example) IT, service, financial industry, public institution, etc.",
+            "title": " Please enter Title.",
+            "detail": "Please enter your inquiry Details."
+        },
+        "cancellationBtn": "Cancellation",
+        "contactUsBtn": "Contact Us"
+    },
+    "VISITOR": {
+        "MAINHOME": {
+            "title": "Visit Reservation Application",
+            "subTitle": "Visitor Reservation",
+            "tabBooktitle": "Book a Visit",
+            "tabBookSubtitle": "Visit Reservation Application",
+            "tabInquirytitle": "Booked Visits",
+            "tabInquirySubtitle": "Visit Reservation Inquiry",
+            "upload": "Upload Visitors",
+            "download": "Download Sample"
+        },
+        "VISITORINQUIRY": {
+            "title": "Visit Reservation Inquiry",
+            "subTitle": "Visit Reservation Inquiry",
+            "edit": "Edit",
+            "selectStatus": "Select status",
+            "approveSelected": "Approve Selected Vsitors",
+            "approve": "Approve",
+            "cancel": "Cancel",
+            "labels": {
+                "visitorName": "Visitor Name",
+                "email": "Email",
+                "contact": "Contact No"
+            },
+            "placeholder": {
+                "visitorName": "Please enter the correct visitor name.",
+                "email": "Please enter an Email",
+                "contact": "Please enter correct contact information."
+            },
+            "reservationInquiryBtn": "Reservation Inquiry",
+            "tableTitle": "Reservation Inquiry Result",
+            "tableHeader": {
+                "no": "NO.",
+                "visitorName": "Visitor Name",
+                "visitorCompanyName": "Visitor Company Name",
+                "personInCharge": "Person In Charge",
+                "tenantCompanyName": "Tenant Company Name",
+                "visitDate": "Visit Date",
+                "visitTime": "Visit Time",
+                "status": "Status",
+                "action": "Action"
+            },
+            "filterOptions": {
+                "all": "All"
+            }
+        },
+        "VISITORFORM": {
+            "pageTitle": "Visit Reservation Application",
+            "pageSubTitle": "Visitor Reservation",
+            "pageSubTitleUpdate": "Visitor Reservation (Edit)",
+            "consentTitle": "Consent to collection and use of personal information",
+            "consentSubTitle": "If you do not agree to the collection and use of personal information, it will not be accepted.",
+            "consentDescription": "<p>■ Purpose of collection and use of personal information</p> <p> The Centropolis Building ('Centropolis') complies with the Personal Information Protection Act and the Information and Communication Network Utilization Promotion and Information Protection Act, and has the following policies to protect users' personal information, rights and interests, and handle users' grievances related to personal information. This policy is subject to change according to the policy of revision or recall of laws. </p> <ul> <li> Items of personal information to be collected <ul> <li> Collection items <p>This service is freely accessible without a separate membership process. However, some personal information is collected only in case of lease inquiries.</p> <p>The personal information collected by Centropolis is as follows.</p> <p>Required Items Name, Email, Contact</p> </li> <li> Collection method <p>Centropolis collects personal information through voluntary provision during the user's service use process. </p> </li> </ul> </li> <li> Sharing and provision of collected personal information<br> In principle, Centropolis does not provide users' personal information to the outside world. However, exceptions are made when there is a request from an investigative agency in accordance with the provisions of the law or in accordance with the procedures and methods prescribed by the law for the purpose of investigation.</li> <li> Consignment of personal information handling<br>Centropolis provides and entrusts the following tasks in relation to the processing of personal information, and stipulates necessary matters for the safe management of personal information when providing and entrusting contracts in accordance with relevant laws. We will notify you on the website if there is any change in the entrusted person and the contents of the entrusted work in the future. <br>Development and operation of the system to provide design with services, and system monitoring of the affairs entrusted to the entrusted company</li> <li> Retention and use period of collected personal information<br>Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved. <br>However, the following information shall be preserved for the period specified for the following reasons. <ul> <li> Reasons for holding information under relevant laws and regulations <ul> <li>Web Site Visit History</li> <li>Reason for preservation: Communication Secret Protection Act</li> <li>Preservation period: 3 months</li> </ul> </li> <li> Reason for holding information according to Centropolis internal policy <ul> <li>Personal information of the user of the lease inquiry</li> <li>Reason for preservation: Identify yourself, provide customized services, and ensure smooth communication channels</li> <li>Preservation period: Until consent is withdrawn</li> </ul> </li> </ul> </li> <li> Procedures and methods for destroying personal information<br>In principle, Centropolis destroys the information without delay after the purpose of collecting and using personal information is achieved. <ul> <li> Revocation procedure <br>This personal information shall not be used for any purpose other than to be retained unless consent is obtained from the law or members.)</li> <li> How to destroy it<br> The destruction method is to destroy personal information printed on paper through a shredder or incineration, permanently delete personal information stored in an electronic file form so that it cannot be restored, and physically and completely shred the storage medium.</li> </ul> </li> <li> Matters concerning the installation, operation, and rejection of an automatic personal information collection device<br> Centropolis can save cookies to the user's browser files. A cookie is a small computer file that the server uses to analyze users' Internet usage habits. Cookies cannot collect personal information, but they can only collect information about users' Internet habits. The information collected in this way cannot identify the user or contact the user. If you wish to prohibit the use of cookies, you may not be able to use them in your browser, but some of the features of the services provided may not work. <ul> <li> encryption of personal information <br> Members' personal information is encrypted and stored and managed. In addition, sensitive data is protected with separate security features, such as encryption when storing and sending.</li> <li> Minimize personal information handling staff<br> Personal information handling staff are limited to the person in charge, and they are regularly updated with a separate password, and management measures are implemented to comply with the privacy policy, such as acquiring new security technologies and providing regular training on privacy obligations. </li> </ul> </li> <li> Personal information protection manager or department in charge of personal information Centropolis designates related departments and personal information protection managers as follows to protect users' personal information and handle complaints related to personal information.<br> <p> Personal information protection manager: Manager of the Centropolis operation team </p> <p> Person in charge of personal information management: Centropolis operation team</p> <p> Email: <a href='mailto:helpdesk@centropolis.seoul.kr' target='_blank'>helpdesk@centropolis.seoul.kr</a></p> <p> You can report any personal information protection complaints arising from using Centropolis' service to the person in charge of personal information protection or the department in charge. </p> <p> Centropolis will respond promptly to users' reports.</p> <p>If you need to report or consult other personal information infringement, please contact the institution below.</p> <ul> <li>Personal Information Infringement Reporting Center (privacy.kisa.or.kr/ 118) </li> <li>Cyber Investigation Division of the Scientific Investigation Department of the Supreme Prosecutors' Office (cybercid.spo.go.kr/ 1301 without a national number)</li> <li>Cyber Security Bureau of the National Police Agency (cyberbureau.police.go.kr/ 182)</li> </ul> </li> <li>Obligation to notify<br>If the contents are added, deleted, or modified according to the government's policy or security technology change, it will be notified through the website at least seven days before the revision. <br>Enforcement date: November 4, 2019</li> </ul>",
+            "checkBoxText": "I agree to the collection and use of personal information (required)",
+            "formPersonTitle": "Enter contact person Information",
+            "requiredText": "Mark is a required input field.",
+            "ProgramInformation": "<ul><li>When applying for visit registration, a visit approval QR will be sent via text message to your phone number.</li><li> Please tag the QR at the information desk on the day of your visit and receive an access card.</li><li>Please enter accurate visitor information.</li><li>When visiting Centropolis building, please note visit approval QR is mandatory.</li></ul>",
+            "labelsPerson": {
+                "name": "Name of person in charge",
+                "tenantCompany": "Tenant Company Name",
+                "visitBuilding": "Visit Building",
+                "landingFloor": "Landing Floor"
+            },
+            "placeholderPerson": {
+                "name": "Please enter the contact person's name correctly.",
+                "tenantCompany": "Please enter the name of tenant company.",
+                "visitBuilding": "Please select the building you wish to visit.",
+                "landingFloor": "Please select the floor you wish to visit."
+            },
+            "formVisitorTitle": "Enter Visitor Information",
+            "labelsVisitor": {
+                "visitorName": "Visitor Name",
+                "companyName": "Company Name",
+                "email": "Email",
+                "contact": "Contact No",
+                "dateVisit": "Date of Visit",
+                "visitTime": "Visit Time",
+                "purposeVisit": "Purpose of Visit",
+                "requestedLang": "Requested Language for QR Code",
+                "english": "English",
+                "korean": "Korean"
+            },
+            "placeholderVisitor": {
+                "visitorName": "Please enter the correct visitor name.",
+                "companyName": "Please enter the correct company name.",
+                "email": "Please enter an Email",
+                "contact": "Please enter correct contact information.",
+                "dateVisit": "Please select correct date of visit",
+                "visitTime": "Please select correct time of visit",
+                "purposeVisit": "Please select purpose of visit",
+                "time": "Time"
+            },
+            "visitorReservationApplicationBtn": "Make a  Reservation",
+            "visitorReservationUpdateBtn": "Update the reservation",
+            "toolTipDescription": "Please enter the correct contact information. A visit approval QR will be texted to the entered contact information"
+        }
+    },
+    "FOOTER": {
+        "termsUse": "Terms of Use",
+        "privacyPolicy": "Privacy policy",
+        "prohibition": "Prohibition of unauthorized e-mail collection",
+        "address": "26 Ujeongguk-ro, Jongno-gu, Seoul",
+        "email": "helpdesk@centropolis.seoul.kr",
+        "copyrightText": "Copyright (c) CENTROPOLIS. All rights reserved"
+    },
+    "HOME": {
+        "Centropolis": "Centropolis",
+        "centerhistoryandculture": "the center of history and culture",
+        "centerpoliticseconomylifeandculture": "The center of politics, economy, life and culture",
+        "mallDescription": "Jongno, the center of Seoul surrounded by Mt. Bukak and Cheonggyecheon! This place, like a tree with deep roots, has long held our history and culture.We embrace and keep various stories.",
+        "VIEWMORE": "VIEW MORE",
+        "Conveniencefacilities": "Convenience facilities for tenants",
+        "TenantExclusiveAmenities": "Tenant Amenities",
+        "cards": {
+            "CentropolisExecutiveLounge": "Centropolis Executive Lounge",
+            "CentropolisExecutiveLoungetitle": "Centropolis Executive Lounge",
+            "details": "DETAILS",
+            "Conference": "Conference",
+            "Conferencetitle": "Conference",
+            "fitness": "Fitness",
+            "fitnesstitle": "Fitness",
+            "LoungeByHAEVICHI": "Nap Room",
+            "LoungeByHAEVICHITitle": "Nap Room",
+            "Refresh": "Shower Room",
+            "Refreshtitle": "Refresh"
+        },
+        "visitorReservation": "Visit Reservations",
+        "visitorReservationtitle": "Visitor Reservation",
+        "LeaseInquirySubTitle": "Lease Inquiry",
+        "LeaseInquiryTitle": "Lease Inquiry",
+        "LeaseInquiryDescription": "Centropolis sets a new standard for business in the heart of downtown Seoul. Maximize the value of your business in a prime office space equipped with cutting-edge facilities, sophisticated design, and exceptional accessibility.",
+        "retailtenants": "retail tenants",
+        "RetailMall": "Retail Mall",
+        "RetailMallDescription": "Centropolis Retail Mall is a distinctive space that offers refined shopping and relaxation in the heart of the city, in collaboration with leading premium lifestyle brands. With its prime location, high foot traffic, and sophisticated spatial design, it presents an exceptional opportunity to elevate your brand value.",
+        "Parkingfacilityinformation": "Parking facility information",
+        "ParkingInformation": "Parking Information",
+        "address": "Address",
+        "addressText": "26 Ujeongguk-ro, Jongno-gu, Seoul",
+        "downloadAPKFile": "Download Android App"
+    },
+    "ABOUTUS": {
+        "BuildingOverview": "Building Overview",
+        "BuildingOutline": "Building Overview",
+        "primeofficebuilding": "A prime office building where history and culture coexist",
+        "Historyculturealivebreathing": "Centropolis, A Prime Office Building Where",
+        "PrimeOfficeBuildingCentropolis": "History and Culture Live",
+        "primeOfficeDescription": "CENTROPOLIS is an original name that combines 'Centro' meaning 'center' and 'Polis' meaning 'ancient Greek city-state', meaning the best contemporary prime office building built on top of historical and cultural grounds. It means 'the center of business' leading the best business lifestyle.",
+        "HistoricalHeritage": "Historical Heritage",
+        "FromHanyangtoSeoul": "From Hanyang to Seoul, standing at the center of 600 years.",
+        "HistoricalHeritageDescription": "Jongno, the center of Seoul surrounded by Mt. Bukak and Cheonggyecheon! Like a tree with deep roots, this place has been embracing our history and culture for a long time and has kept various stories. Centropolis will be located here, which is the center of history and culture, as well as the center of politics, economy, life and culture.",
+        "HarmoniousCoexistence": "Harmonious Coexistence",
+        "Koreasuniquetraditions": "Adding a global level design to Korea's unique traditions and culture",
+        "HarmoniousCoexistenceDescription": "The skyline of Jongno is a harmonious blend of antiquity and splendor! Centropolis, which will become a new landmark in Jongno, is a prime office building that embodies user-centered space and eco-friendly design as an original building that combines traditional beauty with modern sophistication.",
+        "GOLDENCROSSPOINT": "LEED PLATINUM",
+        "GOLDENCROSSPOINTSubTitle": "U.S. Green Building Certification (LEED) PLATINUM Grade Certification",
+        "GOLDENCROSSPOINTDescription": "Jonggak Intersection, where the best business and lifestyle intersect, is a place where history, tradition, life and culture intersect and coexist in harmony. Centropolis, located at the top of its list of brilliant values, will lead the global competitive premium business lifestyle by providing the best work facilities and services.",
+        "GeneralInformation": "General Information",
+        "Architecturaloutline": "Architectural outline",
+        "Architecturaluse": "Architectural use",
+        "ArchitecturaluseValue": "Business, sales, Cultural and Assembly facilities ",
+        "PrincipalUse": "Principal Use",
+        "PrincipalUseValue": "Office, commercial & Cultural and Assembly facilities",
+        "Landarea": "Land area",
+        "LandareaValue": "2,389.81 Pyeong",
+        "SiteArea": "Site Area",
+        "SiteAreaValue": "7,900.2 m<sup>2</sup>",
+        "BuildingArea": "Building area",
+        "BuildingAreaValue": "1,576.79 pyeong",
+        "Buildingarea": "Building Area",
+        "BuildingareaValue": "5,212.53 m<sup>2</sup>",
+        "GrossfloorArea": "Gross floor area",
+        "GrossfloorAreaValue": "42,796.39 pyeong",
+        "GrossFloorarea": "Gross Floor Area",
+        "GrossFloorareaValue": "141,475.68 m<sup>2</sup>",
+        "CulturalHeritageExhibitionFacilityArea": "Cultural Heritage Exhibition Facility Area",
+        "CulturalHeritageExhibitionFacilityAreaValue": "1,915.31 pyeong",
+        "CulturalExhibitionArea": "Cultural Exhibition Area",
+        "CulturalExhibitionAreaValue": "6,331.59 m<sup>2</sup>",
+        "Floorarearatio": "Floor area ratio",
+        "FloorarearatioValue": "1,198.99% (below statutory 1,200%)",
+        "FloorAreaRatio(FAR)": "Floor Area Ratio (FAR)",
+        "FloorAreaRatio(FAR)Value": "1,198.99% (legal Max.1,200%)",
+        "Coverageratio": "Coverage ratio",
+        "CoverageratioValue": "65.98% (70.00% or less by law)",
+        "BuildingCoverageRatio": "Building Coverage Ratio",
+        "BuildingCoverageRatioValue": "65.98% (legal Max.70.00%)",
+        "Scale": "Scale",
+        "ScaleValue": "8 floors below ground / 26 floors above ",
+        "BuildingScale": "Building Scale",
+        "BuildingScaleValue": "8 stories below and 26 stories above ground<br>(Tower A 26F / Tower B 26F)",
+        "Height": "Height",
+        "HeightValue": "113.80m",
+        "buildScale": "Building Height",
+        "Numberparkingspaces": "Number of parking spaces",
+        "NumberparkingspacesValue": "560 units",
+        "ParkingCapacity": "Parking Capacity",
+        "ParkingCapacityValue": "560 car stalls"
+    },
+    "GALLERY": {
+        "title": "CENTROPOLIS Gallery",
+        "subTitle": "Centropolis Gallery"
+    },
+    "LOCATION": {
+        "Location": "Location",
+        "WaytoCome": "Location",
+        "TrafficLocation": "Traffic & Location",
+        "TrafficLocationkr": "Traffic & Location",
+        "NearbySubwayStation": "Nearby Subway Station",
+        "Hoseon(Jonggak)": "Line (Jonggak) Exit 3-1",
+        "Line(Gwanghwamun)": "Line (Gwaghwamun) Exit 4",
+        "Hoseon(Anguk)": "Line (Anguk) Exit 6",
+        "Line(EuljiroEntrance)": "Line (Eugiro Entrance) Exit 3",
+        "NearbyBusStop": "Nearby Bus Stop",
+        "GreenBus": "Green Bus",
+        "BlueBus": "Blue Bus",
+        "JogyesaTemple": "Jogyesa Temple Bus Stop 7022",
+        "JogyesaTemple162": "Jogyesa Temple Bus Stop 162, 172, 401, 406, 704",
+        "AirportBus": "Airport Shuttle",
+        "InsadongAventreeHotel": "Insadong, Aventree Hotel 6005",
+        "PublicTransport": "Public Transport",
+        "PublicTransportation": "Public Transportation",
+        "Navigation": "Navigation",
+        "Address": "Address",
+        "Contacts": "Contacts",
+        "AddressValue": "26 Ujeongguk-ro, Jongno-gu, Seoul",
+        "ContactsValue": "02-6370-5113"
+    },
+    "TENANTEXECLUSIVEAMENITIES": {
+        "title": "Tenant Amenities",
+        "subTitle": "Tenant Amenities",
+        "EXECUTIVE": {
+            "SubTitle": "Centropolis Executive Lounge",
+            "Title": "Centropolis Executive Lounge",
+            "OperatingTime": "Operating Hours",
+            "OperatingTimeValue": "07:30 ~ 18:00 (L.O 17:30) ",
+            "Menu": "Menu",
+            "MenuValue": "coffee, ade, tea, other beverages, bakery, cakes",
+            "Loungerental": "Lounge rental",
+            "LoungerentalValue": "Rental hours (9:00~22:00)",
+            "Inquiry": "Inquiry",
+            "InquiryValue": "02-6370-5153"
+        },
+        "CONFERENCE": {
+            "SubTitle": "Conference",
+            "Title": "Conference",
+            "Operatingtime": "Operating Hours",
+            "OperatingtimeValue": "9 A.M. to 6 P.M. (weekdays only)",
+            "Capacitybytype": "Capacity by type",
+            "CapacitybytypeValue": "3 standard conference rooms (combinable, accommodating over 100 people),<br> 1 video conference room (room for 12 people)",
+            "ReservationInquiry": "Reservation and inquiry",
+            "ReservationInquiryValue": "Use the reservation system or call (02-6370-5151 / 5152)<br>※ Open to public reservation"
+        },
+        "FITNESS": {
+            "SubTitle": "Fitness",
+            "Title": "Fitness",
+            "Operatingtime": "Operating Hours",
+            "OperatingtimeValue": "6:30 A.M. - 8:00 P.M. (weekdays only)",
+            "FacilityInformation": "Facility Information",
+            "FacilityInformationValue": "Exercise equipment: 15 units in total (8 cardio, 7 weights) / GX room: strength training, stretching and yoga class(Paid) / Personal locker (shoes/personal items) available at a charge",
+            "specialNote": "* 27 concurrent users (13 females, 14 males)",
+            "availableLocker": "Total Available Locker / Basket",
+            "maleLocker": "Male: Locker: 14",
+            "femaleLocker": "Female: Locker: 13",
+            "basket": "Basket",
+            "Tenantbenefits": "Tenant benefits",
+            "TenantbenefitsValue": "<li>Free for all tenants (first-come-first-served basis)</li><li>Lifestyle coaching available (schedule via reservation system)</li>",
+            "ReservationInquiry": "Reservation and inquiry",
+            "ReservationInquiryValue": "02-6370-5154"
+        },
+        "REFRESH": {
+            "SubTitle": "Refresh",
+            "Title": "Refresh",
+            "Operatingtime": "Operating Hours",
+            "OperatingtimeValue": "9 A.M. to 6 P.M. (weekdays only)",
+            "FacilityInformation": "Facility Information",
+            "FacilityInformationValue": "<li>Nap room: up to 5 females and 15 males concurrently</li><li>Shower room: up to 4 females and 8 males concurrently (available until 8:30pm for fitness users)</li><li> Nursing room: This is a female-only facility and can be used by up to 2 people at the same time</li>",
+            "Howtouse": "How to use",
+            "HowtouseValue": "<p>Receive/return the access card at the concierge(free)<p><ul><li> Nap room: Please visit the concierge after making a reservation </li><li> Shower Room & Nursing Room : Please visit the concierge</li></ul>",
+            "Inquiry": "Inquiry",
+            "InquiryValue": "02-6370-5151 / 5152"
+        },
+        "Conciergeservice": {
+            "SubTitle": "Concierge service",
+            "Title": "Additional services",
+            "description": "We provide differentiated premium services exclusively for Centropolis residents, Making Your time and money more valuable.",
+            "Serviceprovided": "Service provided",
+            "ServiceprovidedDescription": "Among these services, the reservation information provision service is provided free of charge, and an agency fee is incurred when making an actual reservation (purchase).",
+            "Fortenantcompanies": "For tenant companies",
+            "FortenantcompaniesValue": "<li>Business trip reservation service (hotel/airline quotation/reservation service, Asiana/Korean Air domestic flight ticketing service)</li><li>Reservation service for corporate events and VIP protocols</li><li>Restaurant, rental car information, hospital, train/bus reservation agency service</li><li>Information provision and reservation agency service, such as tour courses</li>",
+            "Forexecutivestenantcompanies": "For executives of tenant companies",
+            "ForexecutivestenantcompaniesValue": "<li>Private lifestyle service for each individual</li><li>Flower delivery, personalized exercise consultation, purchase of tickets for performances, etc., courier service, quick service reservation</li>",
+            "OperatingTime": "Operating Hours",
+            "OperatingTimeValue": "9 A.M. - 6 P.M.",
+            "CallforReservation": "Call for Reservation",
+            "CallforReservationValue": "<ul><li>Phone: 02-6370-5151, 5152 </li><li>Visit the concierge desk (3F Information Desk)</li></ul>"
+        }
+    },
+    "OTHERSERVICE": {
+        "title": "Other Services",
+        "subTitle": "Other Services",
+        "CarWash": "Car Wash",
+        "CarWashService": "Car Wash Service",
+        "OperatingHours": "Operating Hours 06:30~15:30 (Mon~Fri)",
+        "Woori": "Humanstep : 010-5314-1281  / Centropolis B3",
+        "tableTitleFirst": "Monthly fee / VAT excluded / (KRW unit)",
+        "tableHeaderFirst": {
+            "Assortment": "Assortment",
+            "5timesWeek": "5 times a Week",
+            "3timesWeek": "3 times a Week",
+            "TwiceWeek": "Twice a Week",
+            "OnceWeek": "OnceWeek"
+        },
+        "tableDataFirst": {
+            "firstRow": {
+                "Assortment": "Compact Car",
+                "5timesWeek": "130,000",
+                "3timesWeek": "80,000",
+                "TwiceWeek": "65,000",
+                "OnceWeek": "40,000"
+            },
+            "secondRow": {
+                "Assortment": "Midsize Car",
+                "5timesWeek": "140,000",
+                "3timesWeek": "90,000",
+                "TwiceWeek": "75,000",
+                "OnceWeek": "50,000"
+            },
+            "thiredRow": {
+                "Assortment": "SUV",
+                "5timesWeek": "150,000",
+                "3timesWeek": "100,000",
+                "TwiceWeek": "85,000",
+                "OnceWeek": "60,000"
+            },
+            "fourthRow": {
+                "Assortment": "Van",
+                "5timesWeek": "160,000",
+                "3timesWeek": "110,000",
+                "TwiceWeek": "95,000",
+                "OnceWeek": "70,000"
+            }
+        },
+        "PremiumShoecareRepairShop": "Premium Shoecare & Repair Shop",
+        "ShoeCleaningService": "Shoe Cleaning Service",
+        "Inquiry": "Operating Hours 10:00 ~ 18:50 (Tue,Wed,Fri / Opening at 11:30 on Mon and Thu)",
+        "CentropolisB7": "Guddak 010-4330-3671 / Centropolis B3",
+        "tableTitleSecond": "Monthly fee / VAT excluded / (KRW unit)",
+        "tableHeaderSecond": {
+            "Assortment": "Assortment",
+            "Service": "Service",
+            "OnceWeek": "OnceWeek"
+        },
+        "tableDataSecond": {
+            "firstRow": {
+                "Assortment": "Premium Care",
+                "Service": "Lotion exclusively for leather + puff cream + beeswax (moisture & nutrition, color correction, use of imported products only)",
+                "OnceWeek": "40,000 won (8 times/month)"
+            },
+            "secondRow": {
+                "Assortment": "Basic Care",
+                "Service": "Dust Removal + Normal Wax",
+                "OnceWeek": "20,000 won (8 times/month)"
+            }
+        },
+        "specialNote": "* Limited use within 1 month, cannot be carried over (except for boots, suede, and nubuck)",
+        "UmbrellaRentalServiceTitle": "Umbrella Rental Service",
+        "UmbrellaRentalServiceSubTitle": "Umbrella Rental Service",
+        "Contact": "Contact 010-0000-0000",
+        "3FInformationDesk": "Centropolis 2F Informration Desk / Provided in case of rain / Employee ID or business card is needed when requesting",
+        "MailroomServiceTitle": "Mailroom Service",
+        "MailroomServiceSubTitle": "Mailroom Service",
+        "OperationHours": "Operation Hours: 09:00 ~ 18:00 (Mon~Fri)",
+        "Woorivision": "K1 Express 070-4304-1568 / Centropolis 1F",
+        "MonthlyCharge": "Monthly Charge / VAT excluded / (Won)",
+        "tableHeaderLast": {
+            "Services": "Services",
+            "FeeandInstruction": "Fee and Instruction",
+            "InCharge": "In Charge"
+        },
+        "tableDataLast": {
+            "firstRow": {
+                "firstColumnData": "<ul><li>Quick Delivery</li><li>Registered Mail Delivery</li><li>Parcel Delivery (Only for contracted tenants, Partially Paid Service)</li></ul>",
+                "secondColumnData": "Contact representative separately",
+                "lastColumnData": "K1 Express<br>(070-4304-1568)",
+                "extradata": "<ul><li>Um Hyungseob <br>(<a href='callto:01037573400' target='_blank'>010-3757-3400</a> / <a href='samoa@nate.com' target='_blank'>samoa@nate.com</a>)</li><li>Bae Shin Woong <br>(<a href='callto:01096923176' target='_blank'>010-9692-3176</a>/<a href='shinoong1129@naver.com' target='_blank'>shinoong1129@naver.com</a>)</li></ul>"
+            }
+        }
+    },
+    "PARKING": {
+        "title": "Parking Information",
+        "subTitle": "Parking Information",
+        "Numberparkingfloors": "Number of parking floors",
+        "NumberparkingfloorsValue": "B3 ~ B7",
+        "Arrivaldeparturetime": "Arrival and departure time",
+        "ArrivaldeparturetimeValue": "Always",
+        "HoursCharges": "Hours & Charges",
+        "HoursChargesKr": "Hours & Charges",
+        "tableRows": {
+            "OpenHours": "Operating Hours",
+            "OpenHoursValue": "Every Day 00:00 ~ 24:00",
+            "FreeTime": " Vehicle Turnaround Time ",
+            "FreeTimeValue": " Free of charge if you leave within 20 minutes",
+            "Charge": "Charge",
+            "ChargeValue": "2,000 Won / 20 Minutes ",
+            "PaidParking": "Paid Parking",
+            "PaidParkingValue": "242,000 Won / Month ",
+            "RegularParking": "Regular Parking",
+            "RegularParkingValue": "Please Contact your Tenant master for more information"
+        }
+    },
+    "CUSTOMERSERVICE": {
+        "title": "Customer Service Center",
+        "subTitle": "Customer Service Center",
+        "imageTitle": "Customer Center Number",
+        "imageSubTitle": "Content (short information such as location)",
+        "contact": "02-6370-5151",
+        "OperatingHours": "Operating Hours:",
+        "OperatingHoursValue": "AM 09 ~ PM 06",
+        "LunchBreak": "Lunch Break : ",
+        "LunchBreakValue": " AM 00 ~ PM 00",
+        "FindmoreContacts": "Find more Contacts",
+        "tableTitle": "Contacts",
+        "tableHeader": {
+            "Type": "Type",
+            "ContactNumber": "Contact Number",
+            "OperationHours": "Operation Hours"
+        },
+        "tableData": {
+            "firstRow": {
+                "ReservationInquiry": "Reservation Inquiry",
+                "Contact": "02-6370-5151",
+                "operatingHour": " 09:00 AM ~ 06:00 PM"
+            },
+            "secondRow": {
+                "VOCInquiry": "VOC Inquiry",
+                "Contact": "02-0000-0000",
+                "operatingHour": " 00:00 AM ~ 00:00 PM"
+            },
+            "thiredRow": {
+                "VisitorInquiry": "Visitor Inquiry",
+                "Contact": "02-6370-5113, 5114",
+                "operatingHour": "24 Hrs"
+            }
+        }
+    },
+    "TABLE": {
+        "NORECORD": "No Record Found"
+    },
+    "NOTICE": {
+        "title": "Notice",
+        "subTitle": "Announcement",
+        "filterOptions": {
+            "placeholder": "Please Select",
+            "all": "All",
+            "title": "Title"
+        },
+        "searchPlaceholder": "Please enter search item",
+        "NOTICEDETAIL": {
+            "LegalInspection": "Legal Inspection",
+            "description": "CENTROPOLIS Building Tenant Support Facility Guide",
+            "note": "23.00.00",
+            "Tolist": "To list"
+        }
+    },
+    "EVENT": {
+        "title": "Event",
+        "subTitle": "Event",
+        "tableHeading": "Events available for reservation",
+        "searchPlaceholder": "Please enter search item",
+        "VALIDATION": {
+            "isAgree": "Please agree to the event application rules"
+        },
+        "tableHeader": {
+            "NO": "NO.",
+            "Title": "Title",
+            "Dayofweek": "Day of the week",
+            "Paid/Free": "Paid/Free",
+            "dateuse": "date of use",
+            "applicationperiod": "application period",
+            "Application/Numberpeople": "Application / Number of people"
+        },
+        "PROGRAM": {
+            "titleOne": "Event Information",
+            "receiving": "Apply",
+            "deadline": "Deadline",
+            "deadlineModalMesssage": "Reception and payment from the 1st business day to the 2nd Friday of each month.",
+            "termsUse": "<div class='fitness-modal-content'><ul><li>The application period for the paid Event Reservation rules is from the beginning of each month to the second week of each month.</li><li>If the maximum number of customers is reached, the application period may be closed early..</li><li>The class will be held when at least 6 people are recruited, and classes will be closed if the number of members is insufficient.</li><li>Refunds are not possible due to the customer's change of heart. If you request a refund due to an individual's unavoidable reason, we will refund the refund fee (10% of the total amount) based on remaining number of sessions.</li></ul></div>",
+            "labelsOne": {
+                "ProgramName": "Event Name",
+                "Dayofweek": "Day of the week",
+                "timeinformation": "time information",
+                "UsageAmount": "Usage Amount",
+                "DateUse": "Date of Use",
+                "ApplicationPeriod": "Application Period",
+                "Application/Numberpeople": "Application / Number of people",
+                "KRW": "KRW",
+                "permonth": "per month (excluding tax)",
+                "instructor": "Instructor",
+                "Noinstructor": "No Instructor"
+            },
+            "titleSecond": "Personal Information",
+            "requiredText": "Mark is a required input field.",
+            "labelsSecond": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "consentText": "<p>I agree to <u>the Event Reservation rules</u><p>"
+            },
+            "placeholder": {
+                "name": "Hong Gil Dong",
+                "tenantCompany": "CBRE",
+                "email": "Please enter an Email",
+                "contact": "Please enter correct contact information."
+            },
+            "cancelBtn": "Cancel",
+            "nextBtn": "Next",
+            "beforeBtn": "Before",
+            "reservationBtn": "Make a Reservation"
+        }
+    },
+    "ADVERTISEMENT": {
+        "title": "Advertisement",
+        "subTitle": "Advertisement",
+        "filterOptions": {
+            "placeholder": "Please Select",
+            "all": "All",
+            "title": "Title"
+        },
+        "searchPlaceholder": "Please enter search item",
+        "ADVERTISEMENTDETAIL": {
+            "LegalInspection": "Legal Inspection",
+            "description": "CENTROPOLIS Building Tenant Support Facility Guide",
+            "note": "23.00.00",
+            "Tolist": "To list"
+        }
+    },
+    "COMMUNITY": {
+        "title": "Community",
+        "subTitle": "Community",
+        "filterOptions": {
+            "placeholder": "Please Select",
+            "all": "All",
+            "title": "Title"
+        },
+        "searchPlaceholder": "Please enter search item",
+        "COMMUNITYDETAIL": {
+            "LegalInspection": "Legal Inspection",
+            "description": "CENTROPOLIS Building Tenant Support Facility Guide",
+            "note": "23.00.00",
+            "Tolist": "To list"
+        }
+    },
+    "RETAIL": {
+        "title": "Retail Mall",
+        "subTitle": "Retail Mall",
+        "RETAILDETAIL": {
+            "title": "Retail Mall",
+            "subTitle": "Retail Tenants",
+            "floor": "FLOOR",
+            "call": "CALL",
+            "open": "OPEN",
+            "description": "Description",
+            "reservationBtn": "Make a Reservation",
+            "floorGuideTitle": "Floor Guide",
+            "floorGuidesubTitle": "Floor Guide",
+            "specialNote": "* When clicking on a retail item, it moves to the detail page."
+        }
+    },
+    "TENANTSERVICEHOME": {
+        "title": "Tenant Amenities",
+        "subTitle": "Tenant Amenities",
+        "tabs": {
+            "executiveLounge": {
+                "title": "Executive Lounge",
+                "subTitle": "Executive Lounge Reservation"
+            },
+            "conferenceRoom": {
+                "title": "Conference",
+                "subTitle": "Conference Room Reservation",
+                "PAGE": {
+                    "title": "Conference Room Reservation",
+                    "subTitle": "Conference Room Reservation",
+                    "formTitle": "Reservation Information",
+                    "ProgramInformation": "<ul><li>Monday to Friday 09:00 to 18:00</li><li>50% off for tenants</li><li>Free of charge for tenants: 2 hours per room (all tenants on 1 floor / 1 hour and month for split tenants)</li><li>Meeting Package 1: 10,000 won per person for coffee and cake, including VAT (In case of requesting for other beverage, the charge may be differed)</li><li>Meeting Package 2: 30,000 won per coffee and sandwich set, including VAT / At least 20 people / Menu can vary depending on the situation ( Choose one out of Ruben Sandwich, Grilled Vegetable Sandwich, and Chicken Sandwich)</li><li>Packages are available for pre-booking up to two week before the event day</li><li>Reservation availability: 2 months to 1 day prior to the day</li><li>Cancellable time: 2 months to 3 days prior to the day. Penalty may be incurred</li><li>Advance payment of down payment and preparation of contract needed</li><li>Please contact for more than two consecutive days conference room reservation (02-6370-5151)</li></ul>",
+                    "requiredText": "Mark is a required input field.",
+                    "termsUse": "<div class='fitness-modal-content'><ul><li>Regulations concerning the payment of the cost of the event and the deposit for the payment <br/>You must pay 10% of the total amount specified in this contract seven days before the event to confirm your reservation.<ul><li>In the case of food and drinks provided, it must be confirmed seven days before the event, and adjustments cannot be made within seven days of the event.</li><li>Special Meal, excluding food and drinks, requires consultation seven days before the event, and it is possible to consult at a separate price depending on the type of food provided.</li><li>All pre-ordered foods and drinks can be canceled up to five days before the event. If it is before 5 days, 100% down payment will be refunded. There will be a cancellation fee of 30% of the total amount of your order from the 5th day onwards.</li></ul></li><li>Regulations for cancellation of event reservations and rescheduling<ul><li>Cancellation 3 days before the event: You will have to pay a cancellation fee of 20% of the total amount of the event.</li><li>Reservation change 3 days before the event: You have to pay a 10% change fee of the total amount of the event.</li><li>Cancellation within 3 days of the event: You have to pay a cancellation fee of 30% of the total amount of the event.</li><li>Reservation change within 3 days of the event: You have to pay a 20% change fee of the total amount of the event.</li><li>If you cancel on the day of the event, you cannot get a full refund.</li></ul></li><li>If the venue becomes unavailable due to force majeure or other reasons that cannot be adjusted in the conference room, the lounge reserves the right to replace the other venue for the customer. If the customer does not want a replacement location, the customer may cancel the reservation and the down payment will be refunded in full.</li><li>Customers should notify in advance of additional settings and exhibits at the event and discuss the details.</li><li>In the event of lost items related to the event, you need to contact them immediately and check them, and the acquired items after the event are stored for one month and discarded.</li><li>All conference rooms are not allowed to bring in food and alcohol from outside.</li><li>You are responsible for compensation for any loss or damage to the property and property of the conference room due to the guests and the customers themselves participating in the event, the conference room may include remuneration and replacement costs in the final bill. Conference rooms can stop and reject the events in advance if they are deemed to be a safety hazard.</li></ul></div>",
+                    "labels": {
+                        "name": "Name",
+                        "tenantCompany": "Tenant Company",
+                        "email": "Email",
+                        "contact": "Contact No",
+                        "dateUse": "Date of Use",
+                        "usageTime": "Usage Time",
+                        "detail": "Detail",
+                        "consentText": "<p>I agree to <u>the conference room reservation rules</u></p>",
+                        "meetingPackage": "Meeting Package",
+                        "conferenceRoom": "Conference Room",
+                        "equipments": "Services and Additional Equipment",
+                        "toolTipDescriptionParticipantsEquipments": "In case of applying for placard/banner, it can be used after punching",
+                        "toolTipDescriptionMeetingPackageOne": "Meeting Package 1: 10,000 won per person for coffee and cake, including VAT (In case of requesting for other beverage, the charge may be differed)",
+                        "toolTipDescriptionMeetingPackageTwo": "Meeting Package 2: 30,000 won per coffee and sandwich set, including VAT / At least 20 people / Menu can vary depending on the situation ( Choose one out of Ruben Sandwich, Grilled Vegetable Sandwich, and Chicken Sandwich)",
+                        "toolTipDescriptionMeetingPackageThree": "Packages are available for pre-booking up to two week before the event day",
+                        "request": "Request",
+                        "noRequest": "No Request"
+                    },
+                    "placeholder": {
+                        "name": "Hong Gil Dong",
+                        "tenantCompany": "CBRE",
+                        "email": "Please enter an Email",
+                        "contact": "Please enter correct contact information.",
+                        "dateUse": "YYYY.MM.DD",
+                        "startTime": "Start Time",
+                        "endTime": "End Time",
+                        "detail": "Please enter rental information such as number of people, purpose, additional services, and contact information.",
+                        "meetingPackage": "Please select a meeting package",
+                        "conferenceRoom": "Please select a conference room"
+                    },
+                    "cancelBtn": "Cancel",
+                    "nextBtn": "Next"
+                },
+                "CONFIRMPAGE": {
+                    "title": "Conference Room Reservation",
+                    "subTitle": "Conference Room Reservation",
+                    "formTitle": "Reservation Information",
+                    "labels": {
+                        "name": "Name",
+                        "tenantCompany": "Tenant Company",
+                        "email": "Email",
+                        "contact": "Contact No",
+                        "dateUse": "Date of Use",
+                        "usageTime": "Usage Time",
+                        "detail": "Detail",
+                        "meetingPackage": "Meeting Package",
+                        "conferenceRoom": "Conference Room"
+                    },
+                    "beforeBtn": "before",
+                    "reservationBtn": "Make a Reservation"
+                }
+            },
+            "fitness": {
+                "title": "Fitness",
+                "subTitle": "Fitness Reservation"
+            },
+            "sleepingRoom": {
+                "title": "Nap Room",
+                "subTitle": "Nap Room Reservation"
+            }
+        }
+    },
+    "EXECUTIVELOUNGERESERVATION": {
+        "title": "Executive Lounge Reservation",
+        "subTitle": "Executive Lounge Reservation",
+        "formTitle": "Reservation information",
+        "ProgramInformation": "<ul><li>Monday to Friday 09:00-22:00</li><li>Minimum 2 hours: KRW 500,000 / Additional 1 hour: KRW 500,000</li><li>Structural layout such as tables and chairs cannot be changed, and if additional catering is required, the amount will be charged according to the menu after consultation (alcohol can be sold if requested)</li><li>Food or alcohol cannot be brought in without catering, unless consultations and contracts are conducted under the supervision of Haevichi</li><li>Reservation availability: 2 months to 2 weeks in advance on the day</li><li>Cancellable time: 2 months to 2 weeks before the day. Penalty may be incurred</li><li>Additional charges will be incurred for additional use outside of the contracted rental hours</li><li>Advance payment of down payment and preparation of contract needed</li><li>1 hour of preparation before usage time / 1 hour of organization time after usage time, and the relevant time will be charged separately from usage time</li></ul>",
+        "requiredText": "Mark is a mandatory input field.",
+        "toolTipDescriptionParticipants": "Allowing up to 90 people. In case of standing event, allowing up to 150 people.",
+        "toolTipDescriptionParticipantsEquipments": "Entire property and facility out-time during external catering is considered as part of hours of use. In case of using external catering service, disposal of garbage and restoring the facility to its original state are required.",
+        "toolTipDescription": "In case of issuing tax invoice, please prepare business registration certificate and copy of bankbook",
+        "termsUse": "<div class='fitness-modal-content'><h4>Executive Lounge & Conference Room 이용규정</h4><p>『이용안내』</p><br><ul><li>대관 시설 내에는 협의된 음식물 반입만 가능하며 외부 음식물 및 주류 반입이 불가합니다. (생수 제외)</li><li>대관 시설 내에 있는 가구 및 소품은 이동 및 재배치가 불가능합니다.</li><li>행사 준비 시간 및 퇴장 준비 시간은 대관 예약시간에 포함됩니다.</li><li>행사 포스터, 안내문 부착 및 배너 설치 시 시설 미관 또는 시설물을 해하지 않는 선에서 협의 후 부착 및 설치 가능합니다.<ul><li>POP 안내 외 추가 철재 배너 이용 가능 (제작 사이즈 : 430 * 1280) </li></ul></li><li>. 복사 및 프린트 출력 서비스는 유료로 제공됩니다.</li><li>마이크, 엠프, 연설대 무상 대여해 드립니다. (해당일 대여 가능 여부는 업장과 미리 확인 바랍니다.)</li><li>행사 관련 분실물이 발생할 경우 즉시 연락 후 확인이 필요하며, 행사 후 습득물은 6개월 보관 후 폐기합니다.</li><li>고객께서는 행사에 참여하는 고객의 손님 그리고 고객 자신으로 인하여 대관 장소의 재산, 기물에 발생된 모든 손실 및 파손에 대한 보상 책임을 가지며, 컨퍼런스 부서는 이에 대한 보수 및 대체 비용을 최종 청구 금액에 포함시킬 수 있습니다. 또한, 컨퍼런스 부서는 안전에 위해가 된다고 판단 될 경우 사전에 작업의 중지 및 거부를 할 수 있습니다.</li></ul><br><p>『예약 및 취소 환불 규정』</p><br><ul><li>대관료의 30% 계약금 납입시 예약이 확정됩니다. (대관 3일 전까지 계약금 결제해야 하며 미확인 시 확정 불가 및 취소 처리)</li><li>잔금은 대관일 이전 미리 선입금 혹은 현장 결제해야 하며 대관일 이후 잔금 결제 불가합니다. (후불결제 시 보증용 카드 사본 제출 필요)</li><li>본 계약서에 명시된 총 합계 금액은 행사 시작 전 모두 지불하셔야 합니다.</li><li>대관 취소 관련 규정<ul><li>대관 4일 전 취소 : 전액 환불. 취소 수수료 없음</li><li>대관 3일 전 ~ 대관 1일 전 취소 : 납부한 30% 계약금 환불 불가</li><li>대관 당일 취소 시 (노쇼 포함) 대관료 전액 100% 청구</li></ul></li><li>불가항력 또는 기타 컨퍼런스 부서에서 조정할 수 없는 원인으로 인하여 행사 장소를 사용할 수 없게 된 경우, 컨퍼런스 부서에서는 고객에게 다른 장소를 대체해 드릴 수 있는 권리를 갖습니다. 고객께서 대체된 장소를 원하지 않는 경우 고객께서는 예약을 취소하실 수 있으며, 이때 지불된 계약금은 전액 환불 됩니다.</li></ul></div>",
+        "labels": {
+            "name": "Name",
+            "tenantCompany": "Tenant Company",
+            "email": "Email",
+            "contact": "Contact No",
+            "dateUse": "Date of Use",
+            "usageTime": "Usage Time",
+            "startTime": "Start Time",
+            "endTime": "End Time",
+            "consentText": "<p>I agree to <u> the executive lounge reservation rules</ul></p>",
+            "eventPurpose": "Event Purpose",
+            "NumberParticipants": "Number of Participants",
+            "paymentMethod": "Payment Method",
+            "equipment": "Services and Additional Equipment",
+            "request": "Request",
+            "noRequest": "No Request"
+        },
+        "placeholder": {
+            "name": "Hong Gil Dong",
+            "tenantCompany": "CBRE",
+            "email": "Please enter an Email",
+            "contact": "Please enter correct contact information.",
+            "dateUse": "YYYY.MM.DD",
+            "usageTime": "Please select usage time",
+            "startTime": "Start Time",
+            "endTime": "End Time",
+            "eventPurpose": "Event Purpose",
+            "NumberParticipants": "Number of Participants",
+            "paymentMethod": "Payment Method"
+        },
+        "cancelBtn": "Cancel",
+        "nextBtn": "Next",
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "all_day": "All day",
+        "manual": "Manual",
+        "CONFIRMPAGE": {
+            "title": "Executive Lounge Reservation",
+            "subTitle": "Executive Lounge Reservation",
+            "formTitle": "Reservation Information",
+            "labels": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "dateUse": "Date of Use",
+                "usageTime": "Usage Time",
+                "startTime": "Start Time",
+                "endTime": "End Time",
+                "eventPurpose": "Event Purpose",
+                "NumberParticipants": "Number of Participants",
+                "paymentMethod": "Payment Method",
+                "equipment": "Services and Additional Equipment"
+            },
+            "beforeBtn": "before",
+            "reservationBtn": "Make a Reservation"
+        }
+    },
+    "FITNESS": {
+        "title": "Fitness Reservation",
+        "subTitle": "Fitness Reservation",
+        "GXEVENTProgramInformation": "<h4 class='font-20'>GX Program Information</h4><ul><li>Mon, Wed, Fri – Yoga (150,000 won for 10 lessons, VAT excluded) </li><li> Tue, Thu - Yoga (120,000 won 8 lessons, VAT excluded)</li><li>Receive admission and payment from the first business day of the month to the second week’s Friday</li><li>Internet reception and on-site reception are conducted simultaneously (first-come, first-served closing)</li></ul><p>Service inquiries: <a href='tel:02-6370-5154' target='_blank'>02-6370-5154</a></p>",
+        "PTEVENTProgramInformation": "<h4 class='font-20'>PT Program Information</h4><ul><li>Paid program with personal coaching (50 minute)</li><li> Basic weight program available</li><li>10 times - 800,000 (tax excluded)</li></ul><p>Service inquiries: <a href='tel:02-6370-5154' target='_blank'>02-6370-5154</a></p>",
+        "FTEVENTProgramInformation": "<h4 class='font-20'>Fitness Reservation Information</h4><p>Service inquiries: <a href='tel:02-6370-5154' target='_blank'>02-6370-5154</a></p>",
+        "PAIDEVENTProgramInformation": "<h4 class='font-20'>Paid Locker Reservation Information</h4><ul><li>First come, first served (waiting list available) / Deposit KRW 10,000 (cash only)</li><li>Additional reservations are not available as waiting list is full.</li></ul><p>Service inquiries: <a href='tel:02-6370-5154' target='_blank'>02-6370-5154</a></p>",
+        "tableHeading": "Programs available for reservation",
+        "tableHeader": {
+            "NO": "NO.",
+            "Title": "Title",
+            "Dayofweek": "Day of the week",
+            "Yes/Free": "Yes/Free",
+            "dateuse": "date of use",
+            "applicationperiod": "application period",
+            "Application/Numberpeople": "Application / Number of people"
+        },
+        "vatExcluded": "VAT excluded / (Won)",
+        "InfoTable": {
+            "firstRow": {
+                "ColumnOne": "Sportswear",
+                "ColumnTwoValueOne": "One-Time Rental",
+                "ColumnTwoValueTwo": "Monthly Rental"
+            },
+            "secondRow": {
+                "ColumnOne": "Personal Locker",
+                "ColumnTwoValueOne": "Monthly Rental",
+                "ColumnTwoValueTwo": "3 Month Rental",
+                "ColumnTwoValueThree": "1 Year Rental",
+                "ColumnTwoValueFour": "Deposit",
+                "ColumnThreeValue": "Refund on return of locker key"
+            }
+        },
+        "GXPROGRAM": {
+            "titleOne": "Program Information",
+            "receiving": "Apply",
+            "deadline": "Deadline",
+            "deadlineModalMesssage": "Reception and payment from the 1st business day to the 2nd Friday of each month.",
+            "termsUse": "<div class='fitness-modal-content'><ul><li>The application period for the paid GX program (yoga) is from the beginning of each month to the second week of each month.</li><li>If the maximum number of customers is reached, the application period may be closed early..</li><li>The class will be held when at least 6 people are recruited, and classes will be closed if the number of members is insufficient.</li><li>Refunds are not possible due to the customer's change of heart. If you request a refund due to an individual's unavoidable reason, we will refund the refund fee (10% of the total amount) based on remaining number of sessions.</li></ul></div>",
+            "labelsOne": {
+                "ProgramName": "Program Name",
+                "Dayofweek": "Day of the week",
+                "timeinformation": "time information",
+                "UsageAmount": "Usage Amount",
+                "DateUse": "Date of Use",
+                "ApplicationPeriod": "Application Period",
+                "Application/Numberpeople": "Application / Number of people",
+                "KRW": "KRW",
+                "permonth": "per month (excluding tax)",
+                "instructor": "Instructor",
+                "Noinstructor": "No Instructor"
+            },
+            "titleSecond": "Reservation Information",
+            "requiredText": "Mark is a required input field.",
+            "labelsSecond": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "consentText": "<p>I agree to <u>the fitness reservation rules</u><p>"
+            },
+            "placeholder": {
+                "name": "Hong Gil Dong",
+                "tenantCompany": "CBRE",
+                "email": "Please enter an Email",
+                "contact": "Please enter correct contact information."
+            },
+            "cancelBtn": "Cancel",
+            "nextBtn": "Next",
+            "beforeBtn": "Before",
+            "reservationBtn": "Make a Reservation"
+        },
+        "PAIDPT": {
+            "formTitle": "Reservation Information",
+            "requiredText": " Mark is a required input field.",
+            "termsUse": "<div class='fitness-modal-content'><ul><li>You must use the training session at least once a week.<ul><li>The training session will expire automatically after 30 days.</li></ul></li><li>Please sign your personal training record card after each session.</li><li>If an existing trainer is unable to take the lesson, you can replace it with another trainer.</li><li>Refunds are not possible due to the customer's change of heart. If you request a refund due to an individual's unavoidable reason, the refund fee (10% of the total tuition fee) will be calculated based on remaining number of session</li><li>Any rescheduling of the training session must be discussed with the trainer at least 12 hours in advance of the scheduled time, and any postponement of the class that was not notified 12 hours in advance will be treated as a progressed class.</li><li>If you are late for the training session reservation time, the class will be held only for the remaining time from the reservation time.</li><li>It is recommended that you check your current health status through consultation with a doctor or health professional before receiving the training service.<ul><li>A patient abnormal findings must receive written confirmation of precautions, instructions, and health information related to exercise from the doctor and provide it to the trainer.</li></ul></li></ul></div>",
+            "labels": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "DateUse": "Preferred Date",
+                "UsageTime": "Preferred Time",
+                "consentText": "<p>I agree to <u>the fitness reservation rules</u><p> "
+            },
+            "placeholder": {
+                "name": "Hong Gil Dong",
+                "tenantCompany": "CBRE",
+                "email": "Please enter an Email",
+                "contact": "Please enter correct contact information.",
+                "DateUse": "YYYY.MM.DD",
+                "UsageTime": "Please select Usage Time"
+            },
+            "cancelBtn": "Cancel",
+            "nextBtn": "Next",
+            "beforeBtn": "Before",
+            "reservationBtn": "Make a Reservation"
+        },
+        "FITNESS": {
+            "title": "Seat Selection",
+            "Select": "Select Basket ",
+            "Available": "Available",
+            "Taken": "Taken",
+            "AvailableLocker": "Available - Locker",
+            "SelectLocker": "Select - Locker",
+            "formTitle": "Reservation Information",
+            "requiredText": " Mark is a required input field.",
+            "labels": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "DateUse": "Usage Date",
+                "UsageTime": "Usage time",
+                "consentText": "I agree to the",
+                "reservationRules": "fitness reservation rules",
+                "TotalUsageTime": "Total Usage Time",
+                "seatnumber": "Locker/Basket Number"
+            },
+            "placeholder": {
+                "name": "Hong Gil Dong",
+                "tenantCompany": "CBRE",
+                "email": "Please enter an Email",
+                "contact": "Please enter correct contact information.",
+                "DateUse": "YYYY.MM.DD",
+                "UsageTime": "Please select Usage Time",
+                "TotalUsageTime": "Please select Total Usage Time",
+                "seatnumber": "Please select correct Locker/Basket Number"
+            },
+            "cancelBtn": "Cancel",
+            "nextBtn": "Next",
+            "beforeBtn": "Before",
+            "hour": "hour",
+            "mintue": "minutes",
+            "reservationBtn": "Make a Reservation"
+        },
+        "PAIDLOCKER": {
+            "formTitle": "Reservation Information",
+            "requiredText": " Mark is a required input field.",
+            "termsUse": "<div class='fitness-modal-content'><ul><li>Personal locker (Paid Locker) rental can be paid every month, 3 months, or 1 year, and please follow the payment period strictly.</li><li>In addition to the rental fee, you have to pay a deposit of 10,000 won, and this figure will be returened upon return of your key after reservation expiration <br/>(If you lose your key, the deposit will be used to make a new key)</li><li>You must empty your locker within a week of the expiration date of the rental period. If you do not empty within one week, the rental period will be automatically extended to one month and the deposit will not be refunded. Items that have not been collected after a month will be disposed.</li><li>Refunds are not possible due to the customer's change of heart. If you request a refund due to an individual's unavoidable reason, the fee will be refunded and the refund amount is prorated after deduction of 10% charge.</li><li>Only one personal locker can be rented per person, and the rental period cannot be suspended or transferred.</li></ul></div>",
+            "labels": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "startDate": "Start Date",
+                "periodTime": "Period of Use",
+                "consentText": "<p>I agree to <u>the fitness reservation rules</u></p>",
+                "month": "month"
+            },
+            "placeholder": {
+                "name": "Hong Gil Dong",
+                "tenantCompany": "CBRE",
+                "email": "Please enter an Email",
+                "contact": "Please enter correct contact information.",
+                "startDate": "YYYY.MM.DD",
+                "periodTime": "Please select period of use"
+            },
+            "cancelBtn": "Cancel",
+            "nextBtn": "Next",
+            "beforeBtn": "Before",
+            "reservationBtn": "Make a Reservation"
+        }
+    },
+    "VOCHISTORYDETAIL": {
+        "title": "VOC Application History",
+        "total": "Total",
+        "items": "Items",
+        "INCONVENIENCE": {
+            "tableHeader": {
+                "no": "NO.",
+                "title": "Title ",
+                "typeComplaint": "Type of complaint ",
+                "status": "Status",
+                "registeredDate": "Registered Date"
+            },
+            "inquiryBtn": "New Inquiry",
+            "labels": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "floor": "Floor",
+                "inconvenienceType": "Inconvenience type",
+                "inquiryDetail": "Inquiry Detail",
+                "inquiryAnswer": "Inquiry Answer",
+                "inquiryRating": "Inquiry Rating"
+            },
+            "listBtn": "To List",
+            "addInquiryBtn": "Add Inquiry",
+            "addRatingBtn": "Rate Us",
+            "resolveInquiry": "Resolve Inquiry"
+        },
+        "LIGHTOUT": {
+            "tableHeader": {
+                "no": "NO.",
+                "requestedFloor": "Requested Floor",
+                "requestDate": "Request Date",
+                "LightsOutstartTime": "Lights out start time",
+                "LightsOutendTime": "Lights out end time",
+                "status": "Status",
+                "registeredDate": "Registered Date"
+            },
+            "title": "Inquiry Detail",
+            "labels": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "requestedFloor": "Requested Floor",
+                "requestDate": "Request Date",
+                "lightOutstartTime": "light out start time",
+                "lightOutendTime": "light out end time",
+                "status": "Status",
+                "detail": "Detail"
+            },
+            "listBtn": "To List",
+            "approve": "Approve",
+            "reject": "Reject"
+        },
+        "AIRCONDITIONING": {
+            "tableHeader": {
+                "no": "NO.",
+                "requestedFloor": "Requested Floor",
+                "requestDate": "Request Date",
+                "uptime": "Uptime",
+                "downtime": "Downtime",
+                "usageTime": "Usage Time",
+                "status": "Status",
+                "registeredDate": "Registered Date"
+            },
+            "title": "Inquiry Detail",
+            "labels": {
+                "name": "Name",
+                "tenantCompany": "Tenant Company",
+                "email": "Email",
+                "contact": "Contact No",
+                "requestedFloor": "Requested Floor",
+                "heating/cooling": "heating / cooling",
+                "requestDate": "Request Date",
+                "uptime": "Uptime",
+                "usageTime": "Usage Time",
+                "status": "Status",
+                "detail": "Detail",
+                "hourWon": "hour (---Won)"
+            },
+            "listBtn": "To List",
+            "approve": "Approve",
+            "reject": "Reject"
+        }
+    },
+    "SLEEPINGROOM": {
+        "title": "Nap Room Reservation",
+        "subTitle": "Nap Room Reservation",
+        "seatSelection": "Seat Selection",
+        "ProgramInformation": "<ul><li>Monday to Friday 09:00 to 18:00</li><li>Available for up to 5 women and 15 men at the same time</li><li>After QR authentication at the concierge desk, receive the card key and use.</li><li>Knee blanket provided, received at concierge desk</li></ul>",
+        "seatSelectionValueFemale": "Nap Room(Female)",
+        "Seat": "Seat",
+        "Select": "Select",
+        "Available": "Available",
+        "Taken": "Taken",
+        "showRefreshMap": "Show Refresh Map",
+        "formTitle": "Reservation Information",
+        "requiredText": "Mark is a required input field.",
+        "termsUse": "<div class='fitness-modal-content'><ul><li>In case of not using the facility after reservation, your reservation for nap room will be banned for a week</li></ul></div>",
+        "labels": {
+            "name": "Name",
+            "tenantCompany": "Tenant Company",
+            "email": "Email",
+            "contact": "Contact No.",
+            "DateUse": "Date of Use",
+            "UsageTime": "Usage Time",
+            "consentText": "<p><font color=red>(Required)</font> I agree to the nap room reservation rules.</p>",
+            "consentTextMore": "More",
+            "TotalUsageTime": "Total Usage Time",
+            "seatnumber": "Seat number",
+            "seat": "Seat",
+            "hour": "hour",
+            "mintue": "minutes"
+        },
+        "placeholder": {
+            "name": "Hong Gil Dong",
+            "tenantCompany": "CBRE",
+            "email": "Please enter an Email",
+            "contact": "Please enter correct contact information.",
+            "DateUse": "YYYY.MM.DD",
+            "UsageTime": "Please select Usage Time",
+            "UsageStartTime": "Start Time",
+            "UsageEndTime": "End Time",
+            "TotalUsageTime": "Please select Total Usage Time",
+            "seatnumber": "Please select correct Seat Number"
+        },
+        "cancelBtn": "Cancel",
+        "nextBtn": "Next",
+        "beforeBtn": "Before",
+        "reservationBtn": "Make a Reservation"
+    },
+    "notice": {
+        "title": "Notice",
+        "Description": "The B2F is currently under construction.",
+        "Description1": "Only the Urban Grove store remains open. Thank you for your understanding.",
+        "donotShowbtn": "Don't show again today"
+    },
+    "AMENTIES_HOME": {
+        "btnIntro": "Introduction",
+        "btnReservation": "Reservation"
+    },
+    "REFRESH_LOUNGE": {
+        "title": "Refresh Lounge",
+        "subTitle": "Refresh Lounge",
+        "resevationNotAvailable": "Reservations are not available at this time.",
+        "thereIsAccessLimitByNoShow": "Refresh Lounge reservations are limited.",
+        "thereIsAccessLimitByNoShowDescriptionCauseDate": " no-shows, until ",
+        "thereIsAccessLimitByNoShowDescriptionUntil": ", Refresh Lounge reservations are limited until then.",
+        "reservationInformation": "Refresh Lounge Reservation Guide",
+        "formTitle": "Reservation Information",
+        "requiredText": "Mark is a required input field.",
+        "labels": {
+            "seatnumber": "Seat number",
+            "DateUse": "Date of Use",
+            "UsageTime": "Usage Time",
+            "consentText": "<p><font color=red>(Required)</font> I agree to the nap room reservation rules.</p>",
+            "consentTextMore": "More",
+            "TotalUsageTime": "Total Usage Time",
+            "mintue": "minutes"
+        },
+        "placeholder": {
+            "seatnumber": "Please select correct Seat Number",
+            "DateUse": "YYYY.MM.DD",
+            "UsageStartTime": "Start Time",
+            "UsageEndTime": "End Time"
+        },
+        "cancelBtn": "Cancel",
+        "nextBtn": "Next",
+        "beforeBtn": "Before",
+        "editBtn": "Edit",
+        "reservationBtn": "Make a Reservation",
+        "btnToMypage": "My page",
+        "btnClose": "Close",
+        "successMessageTitle": "Your reservation has been completed.",
+        "successEditMessageTitle": "Your reservation has been updated.",
+        "successMessageDescription": "You can check your reservation details on the My page.",
+        "pleaseSelectSeat": "Please select a seat.",
+        "preview": "Preview"
+    },
+    "CONFERENCE_ROOM": {
+        "title": "Conference Room",
+        "subTitle": "Conference Room",
+        "reservationTitle": "Conference Room Reservation",
+        "reservationSubTitle": "Conference Room",
+        "userName": "Name",
+        "userEmail": "Email",
+        "userPhone": "Phone No.",
+        "reservationDate": "Date of Use",
+        "resevationNotAvailable": "Reservations are not available at this time.",
+        "thereIsAccessLimitByNoShow": "Conference Room reservations are limited.",
+        "thereIsAccessLimitByNoShowDescriptionCauseDate": " no-shows, until ",
+        "thereIsAccessLimitByNoShowDescriptionUntil": ", Conference Room reservations are limited until then.",
+        "reservationInformation": "Conference Room Reservation Guide",
+        "formTitle": "Reservation Information",
+        "requiredText": "Mark is a required input field.",
+        "titleEquipments": "Services and Additional Equipment",
+        "titleAttendees": "Additional Staff",
+        "titleRoomInformation": "Conference Room Information",
+        "availableFreeReservationHours": "Available Free Reservation",
+        "useFreeReservationHours": "Use Free Reservation Hour(s)",
+        "selecteConferenceRoom": "Please select a conference room",
+        "viewConferenceRoomLocation": "View Conference Room Location",
+        "avaiableCapacity": "Available Capicity",
+        "avaiablePrice": "Usage Price",
+        "labels": {
+            "roomNumber": "Conference room",
+            "paymentMethod": "Payment Method",
+            "detail": "Purpose",
+            "attendees": "Attendees",
+            "attendeeUnit": "person(s)",
+            "DateUse": "Date of Use",
+            "created": "Created",
+            "upload": "Upload",
+            "UsageTime": "Usage Time",
+            "consentText": "<p><font color=red>(Required)</font> I agree to the nap room reservation rules.</p>",
+            "consentTextMore": "More",
+            "TotalUsageTime": "Total Usage Time",
+            "mintue": "minutes",
+            "hours": "hour(s)"
+        },
+        "placeholder": {
+            "roomNumber": "Please select correct Seat Number",
+            "paymentMethod": "Please select Payment Method",
+            "detail": "Please enter the Purpose of conference",
+            "attendees": "Please enter the number of Attendees",
+            "DateUse": "YYYY.MM.DD",
+            "UsageStartDate": "Start Date",
+            "UsageEndDate": "End Date",
+            "UsageStartTime": "Start Time",
+            "UsageEndTime": "End Time"
+        },
+        "cancelBtn": "Cancel",
+        "nextBtn": "Next",
+        "beforeBtn": "Before",
+        "editBtn": "Edit",
+        "reservationBtn": "Make a Reservation",
+        "btnToMypage": "My page",
+        "btnClose": "Close",
+        "successMessageTitle": "Your reservation has been completed.",
+        "successEditMessageTitle": "Your reservation has been updated.",
+        "successMessageDescription": "You can check your reservation details on the My page.",
+        "pleaseSelectSeat": "Please select a seat.",
+        "preview": "Preview"
+    },
+    "SLEEPING_ROOM": {
+        "title": "Nap Room",
+        "subTitle": "Nap Room",
+        "reservationInformation": "Nap Room Reservation Guide",
+        "reservationInformationOpen": "Open",
+        "reservationInformationClose": "Close",
+        "thereIsAccessLimitByNoShow": "Complimentary nap room reservations are limited.",
+        "thereIsAccessLimitByNoShowDescriptionCauseDate": " no-shows, until ",
+        "thereIsAccessLimitByNoShowDescriptionUntil": ", free nap room reservations are limited until then.",
+        "resevationNotAvailable": "Reservations are not available at this time.",
+        "resevationNotAvailableDescription": "Reservations are available between 00:00 and 17:30.",
+        "paidCoupon": "Paid Pass",
+        "thereIsNoPaidCoupon": "No paid pass.",
+        "pleaseSelectSeat": "Please select a seat.",
+        "pleaseSelectTime": "Please select a time.",
+        "MensRoom": "Men's room",
+        "WomensRoom": "Women's room",
+        "am": "AM",
+        "pm": "PM",
+        "free": "FREE",
+        "paid": "PAID",
+        "btnCancel": "Cancel",
+        "btnEdit": "Edit",
+        "btnClose": "Close",
+        "btnToMypage": "My page",
+        "selected": "Selected",
+        "available": "Available",
+        "unavailable": "Unavailable ",
+        "successMessageTitle": "Your reservation has been completed.",
+        "successEditMessageTitle": "Your reservation has been updated.",
+        "successMessageDescription": "You can check your reservation details on the My page.",
+        "reservationManagement": "Actions",
+        "reservationAppliedTime": "Applied Time",
+        "previewFreeSleepingRoom": "Preview of free room",
+        "previewPaidSleepingRoom": "Preview of paid room",
+        "tooltipPaidSleepingRoom": "Instructions for using paid nap rooms",
+        "tooltipPaidSleepingRoomDescription": "You can use the paid nap room after purchasing a nap room membership.",
+        "reservationOnlyOneHour": "Reservations can be made for up to 1 hour."
+    },
+    "EXECUTIVE_LOUNGE": {
+        "title": "Executive Lounge",
+        "subTitle": "Executive Lounge",
+        "userName": "Name",
+        "userEmail": "Email",
+        "userPhone": "Phone No.",
+        "reservationDate": "Date of Use"
+    },
+    "WELLNESS_CENTER": {
+        "title": "Wellness Center",
+        "subTitle": "Wellness Center"
+    },
+    "GOLF_SEAT": {
+        "title": "Golf Reservation",
+        "information": "Golf Reservation Information",
+        "subTab": "Golf Seat",
+        "reservationInformationOpen": "Open",
+        "reservationInformationClose": "Close",
+        "thereIsAccessLimitByNoShow": "Golf reservations are limited.",
+        "thereIsAccessLimitByNoShowDescriptionCauseDate": " no-shows, until ",
+        "thereIsAccessLimitByNoShowDescriptionUntil": ", golf reservations are limited until then.",
+        "paidCoupon": "Paid Usage Pass",
+        "thereIsNoPaidCoupon": "There is no Paid Usage Pass.",
+        "pleaseSelectDate": "Please select a date.",
+        "pleaseSelectTime": "Please select a time.",
+        "pleaseSelectSeat": "Please select a seat.",
+        "preview": "Preview",
+        "startTime": "Start Time",
+        "endTime": "End Time",
+        "btnCancel": "Cancel",
+        "btnEdit": "Edit",
+        "btnClose": "Close",
+        "btnToMypage": "My page",
+        "selected": "Selected",
+        "available": "Available",
+        "unavailable": "Unavailable ",
+        "successMessageTitle": "Your reservation has been completed.",
+        "successEditMessageTitle": "Your reservation has been updated.",
+        "successMessageDescription": "You can check your reservation details on the My page.",
+        "MYPAGE": {
+            "reservationNo": "No.",
+            "seatNo": "Seat No.",
+            "reservationDate": "Date of Use",
+            "reservationTime": "Usage Time",
+            "reservationStatus": "Status",
+            "reservationManagement": "Actions"
+        }
+    },
+    "GOLF_LESSON": {
+        "title": "Golf Lesson",
+        "subTab": "Golf Lesson",
+        "reservationInformationOpen": "Open",
+        "reservationInformationClose": "Close",
+        "thereIsAccessLimitByNoShow": "Golf lessons are limited.",
+        "thereIsAccessLimitByNoShowDescriptionCauseDate": " no-shows, until ",
+        "thereIsAccessLimitByNoShowDescriptionUntil": ", golf lessons are limited until then.",
+        "pleaseSelectDate": "Please select a date.",
+        "pleaseSelectTime": "Please select a time.",
+        "pleaseSelectSeat": "Please select a seat.",
+        "btnCancel": "Cancel",
+        "btnEdit": "Edit",
+        "btnClose": "Close",
+        "btnToMypage": "My page",
+        "selected": "Selected",
+        "available": "Available",
+        "unavailable": "Unavailable ",
+        "successMessageTitle": "Your reservation has been completed.",
+        "successEditMessageTitle": "Your reservation has been updated.",
+        "successMessageDescription": "You can check your reservation details on the My page.",
+        "MYPAGE": {
+            "reservationNo": "No.",
+            "reservationDate": "Date of Use",
+            "reservationTime": "Usage Time",
+            "reservationStatus": "Status"
+        }
+    },
+    "PT": {
+        "title": "PT",
+        "MYPAGE": {
+            "reservationNo": "No.",
+            "reservationDate": "Date of Use",
+            "reservationTime": "Usage Time",
+            "reservationStatus": "Status"
+        }
+    },
+    "GX": {
+        "title": "GX",
+        "information": "GX Reservation Guide",
+        "availableProgram": "Available Program",
+        "paidCoupon": "Paid Usage Pass",
+        "thereIsNoPaidCoupon": "There is no Paid Usage Pass.",
+        "MYPAGE": {
+            "reservationNo": "No.",
+            "seatNo": "Program",
+            "seatNoPlaceholder": "Select an available program.",
+            "reservationDate": "Date of Use",
+            "reservationTime": "Usage Time",
+            "reservationStatus": "Status",
+            "reservationManagement": "Actions"
+        }
+    },
+    "RESERVATION_COMMON": {
+        "reservationInformation": "Reservation Information",
+        "total": "Total",
+        "items": " Items",
+        "seats": " Seats",
+        "btnCancel": "Cancel",
+        "btnEdit": "Edit",
+        "NoReservations": "There is no reservation record.",
+        "loadMore": "View More...",
+        "title": {
+            "amenityReservationHistory": "Amenity Reservation History",
+            "wellnessReservationHistory": "Wellness Reservation History"
+        },
+        "consent": {
+            "WELLNESS_GYM_GUIDE": "GYM Usage Guide",
+            "WELLNESS_GX_GUIDE": "GX Usage Guide",
+            "WELLNESS_PT_GUIDE": "PT Usage Guide",
+            "WELLNESS_SUSPEND": "Temporary Suspension & Transfer",
+            "WELLNESS_CANCEL": "Withdrawal",
+            "WELLNESS_GYM_TERMS": {
+                "terms": "GYM Usage Rules",
+                "agree": "I agree to the GYM Usage Rules."
+            },
+            "WELLNESS_GX_TERMS": {
+                "terms": "GX Usage Rules",
+                "agree": "I agree to the GX Usage Rules."
+            },
+            "WELLNESS_GOLF_GUIDE": "Golf Usage Guide",
+            "WELLNESS_GOLF_TERMS": {
+                "terms": "Golf Usage Rules",
+                "agree": "I agree to the Golf Usage Rules."
+            },
+            "NAPROOM_FREE_GUIDE": "Free Nap Room Usage Guide",
+            "NAPROOM_PAID_GUIDE": "Paid Nap Room Usage Guide",
+            "NAPROOM_TERMS": {
+                "terms": "Nap Room Usage Rules",
+                "agree": "I agree to the Nap Room Usage Rules."
+            },
+            "required": "<font color=red>(required)</font>",
+            "more": "More",
+            "btnAgree": "Agree"
+        }
+    }
+}

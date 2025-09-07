@@ -1,0 +1,6 @@
+<svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="50" height="50" fill="white"/>
+  <!-- Minus sign -->
+  <rect x="10" y="22" width="30" height="5" fill="black"/>
+</svg>

@@ -1,0 +1,109 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.my-page-otr {
+  .my-page-innr {
+    &.company-maypage {
+      width: 50%;
+      @media only screen and (max-width: 767px) {
+        width: 100%;
+      }
+      .my-page-left {
+        width: auto;
+      }
+    }
+
+    .right-link {
+      &:hover {
+        color: variables.$red-cc;
+      }
+    }
+  }
+}
+
+.serv-otr {
+  .serv-box {
+    &.serv-box-3 {
+      width: 33.33%;
+    }
+  }
+}
+
+.table-wrapper {
+  .tenantcompanyinquirytable {
+    tr {
+      th {
+        &:nth-child(2) {
+          text-align: left;
+        }
+      }
+
+      td {
+        text-align: center;
+
+        .training-txt {
+          text-align: left;
+        }
+
+        .yoga-txt {
+          min-width: 110px;
+          display: inline-block;
+        }
+      }
+    }
+  }
+}
+
+.t-gray {
+  color: variables.$black-a4;
+}
+
+.t-red {
+  color: variables.$red-57;
+}
+.t-orange {
+  color: variables.$red-cc;
+}
+
+.t-brown {
+  color: variables.$brown-73;
+}
+.text-right {
+  text-align: right;
+}
+
+.compliants-receivedbox {
+  .complaints-data-header {
+    h6 {
+      color: variables.$red-cc;
+      margin-bottom: 16px;
+      line-height: 160%;
+    }
+    .personal-cmnhead {
+      h3 {
+        color: variables.$black-33;
+        width: calc(100% - 112px);
+        @media only screen and (max-width: 767px) {
+          width: 100%;
+          margin-bottom: 10px;
+        }
+      }
+      p {
+        line-height: 160%;
+        width: 112px;
+        text-align: right;
+        @media only screen and (max-width: 767px) {
+          width: 100%;
+          text-align: left;
+        }
+      }
+    }
+  }
+  .complaints-data-body {
+    padding: 24px;
+    background: variables.$white-fb;
+    border-top: 1px solid variables.$white-cf;
+    @media only screen and (max-width: 767px) {
+      padding: 16px;
+    }
+  }
+}

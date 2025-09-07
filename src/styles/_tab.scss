@@ -1,0 +1,42 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.tabs-header {
+  display: flex;
+  margin-bottom: 60px;
+  @media only screen and (max-width: 767px) {
+    margin: 0 -16px;
+    padding: 0 16px;
+    margin-bottom: 32px;
+    overflow-x: auto;
+    white-space: nowrap;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+  li {
+    width: 100%;
+    padding: 16px;
+    border-bottom: 1px solid variables.$white-cf;
+    color: variables.$black-66;
+    font-size: 20px;
+    line-height: 100%;
+    text-align: center;
+    cursor: pointer;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @media only screen and (max-width: 991px) {
+      font-size: 16px;
+    }
+    @media only screen and (max-width: 767px) {
+      font-size: 14px;
+    }
+    &.active {
+      border-width: 2px 2px 0px 2px;
+      border-color: variables.$red-cc;
+      color: variables.$red-cc;
+      font-weight: 600;
+    }
+  }
+}

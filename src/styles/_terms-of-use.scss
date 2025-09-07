@@ -1,0 +1,253 @@
+@use 'variables'; // _variables.scss 파일을 사용하도록 추가
+
+.terms-hdr {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 130%;
+  color: variables.$black-18;
+  margin-bottom: 8px;
+  @media only screen and (max-width: 767px) {
+    font-size: 16px;
+  }
+}
+.mb-30 {
+  margin-bottom: 30px;
+  @media only screen and (max-width: 767px) {
+    margin-bottom: 20px;
+  }
+}
+.terms-of-use {
+  h6 {
+    font-weight: 600;
+    font-size: 18px;
+    color: variables.$black-33;
+    line-height: 160%;
+    @media only screen and (max-width: 767px) {
+      font-size: 14px;
+      font-weight: 400;
+    }
+  }
+  .mb-24 {
+    margin-bottom: 24px;
+    @media only screen and (max-width: 767px) {
+      margin-bottom: 16px;
+    }
+  }
+}
+.mt-30 {
+  margin-top: 30px;
+  @media only screen and (max-width: 767px) {
+    margin-top: 20px;
+  }
+}
+.terms-of-use {
+  a {
+    color: variables.$black-33;
+  }
+}
+
+.privacy-listing {
+  counter-reset: pointlist;
+  li {
+    position: relative;
+    margin-bottom: 30px;
+    @media only screen and (max-width: 767px) {
+      margin-bottom: 20px;
+    }
+    &::before {
+      counter-increment: pointlist;
+      content: counter(pointlist) '. ';
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    .privacy-listing-circle {
+      counter-reset: circlelist;
+      &.list-0 {
+        li {
+          margin-bottom: 0;
+        }
+      }
+      li {
+        position: relative;
+        margin-bottom: 30px;
+        @media only screen and (max-width: 767px) {
+          margin-bottom: 20px;
+        }
+        &::before {
+          counter-increment: circlelist;
+          content: counter(circlelist);
+          width: 17px;
+          height: 17px;
+          border: 1px solid variables.$black-33;
+          border-radius: 50%;
+          display: inline-block;
+          text-align: center;
+          line-height: 1.1;
+          margin-right: 5px;
+          font-size: 15px;
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+.privacy-listing-circle {
+  counter-reset: circlelist;
+  &.list-0 {
+    li {
+      margin-bottom: 0;
+    }
+  }
+  li {
+    position: relative;
+    margin-bottom: 30px;
+    @media only screen and (max-width: 767px) {
+      margin-bottom: 20px;
+    }
+    &::before {
+      counter-increment: circlelist;
+      content: counter(circlelist);
+      width: 20px;
+      height: 20px;
+      border: 1px solid variables.$black-33;
+      border-radius: 50%;
+      display: inline-block;
+      text-align: center;
+      line-height: 1.1;
+      margin-right: 5px;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.privacy-listing-dashed {
+  li {
+    position: relative;
+    margin-bottom: 30px;
+    @media only screen and (max-width: 767px) {
+      margin-bottom: 20px;
+    }
+    &::before {
+      content: '-';
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.privacy-listing-dashed {
+  li {
+    position: relative;
+    margin-bottom: 30px;
+    @media only screen and (max-width: 767px) {
+      margin-bottom: 20px;
+    }
+    &::before {
+      content: '-';
+      counter-increment: inherit;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.privacy-listing-right-circle {
+  counter-reset: rightcircle;
+
+  li {
+    position: relative;
+    margin-bottom: 30px;
+
+    &::before {
+      counter-increment: rightcircle;
+      content: counter(rightcircle) ') ';
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    .privacy-listing-dashed {
+      li {
+        position: relative;
+        margin-bottom: 30px;
+
+        &::before {
+          content: '-';
+          counter-increment: inherit;
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+.pr-table {
+  table {
+    width: 100%;
+
+    tr {
+      th {
+        padding: 20px;
+        text-align: center;
+        background: variables.$white-fa;
+        border: 1px solid variables.$white-cf;
+        font-weight: 400;
+        &.m-text-left {
+          @media only screen and (max-width: 767px) {
+            text-align: left;
+          }
+        }
+        @media only screen and (max-width: 767px) {
+          padding: 14px;
+        }
+      }
+
+      td {
+        text-align: left;
+        padding: 20px;
+        border: 1px solid variables.$white-cf;
+        font-weight: 500;
+        line-height: 130%;
+        color: variables.$black-18;
+        @media only screen and (max-width: 767px) {
+          padding: 14px;
+          line-height: 160%;
+          font-weight: 400;
+        }
+        &.text-center {
+          text-align: center;
+        }
+      }
+
+      .w-4 {
+        width: 26%;
+        &.mw-50 {
+          @media only screen and (max-width: 767px) {
+            width: 50%;
+          }
+        }
+      }
+    }
+  }
+}
+.mt-8 {
+  margin-top: 8px;
+}
